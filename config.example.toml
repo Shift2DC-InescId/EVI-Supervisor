@@ -1,0 +1,31 @@
+[can]
+# On the EVI Linux target this will normally be socketcan/can0.
+interface = "socketcan"
+channel = "can0"
+bitrate = 500000
+supervisor_node_id = 2
+heartbeat_ms = 1000
+
+[chargepoint]
+type = "EVIS_A_CCS"
+interface = "EXTENDED"
+# Physical power unit node seen on the CAN bus as MPU_ID_80 in the DBC.
+power_unit_node_id = 80
+# AllocationWord uses EVI allocation indexes, not CAN node IDs; keep BMPU 1.
+bmpu_list = [1]
+allocation_mode = "parallel"
+
+[limits]
+max_power_w = 150000
+max_voltage_v = 500
+max_current_a = 200
+max_ac_current_a = 100
+min_power_w = 0
+
+[web]
+host = "0.0.0.0"
+port = 8081
+username = "admin"
+password = "admin"
+session_secret = "change-me-before-deployment"
+session_max_age_seconds = 28800

@@ -1,0 +1,19 @@
+[[nodes_config]]
+node_type = "pm"
+node_id = 17
+EV_MaxDcVoltage = 500
+EV_MinDcChargeCurrent = 1
+EV_MaxDcChargeCurrent = 60
+EV_TargetDcVoltage = 400
+
+[[nodes_config]]
+node_type = "mpu"
+node_id = 80
+
+
+[[nodes_config]]
+node_type = "bmpu"
+node_id = 94
+
+
+

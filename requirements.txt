@@ -1,0 +1,7 @@
+fastapi>=0.111,<1.0
+uvicorn[standard]>=0.30,<1.0
+canopen==2.1.0
+python-can>=4.1,<5.0
+python-multipart>=0.0.9,<1.0
+tomli>=2.0; python_version < '3.11'
+./Documentation/watt_node-2.9.1+04d7514-py3-none-any.whl

@@ -1,0 +1,2154 @@
+VERSION "created by canmatrix"
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: EVIS_A PM_CCS_A EVIS_B PM_CCS_B EVIS_C PM_CCS_C EVIS_D PM_CCS_D PM_CHA_A PM_CHA_B PM_CHA_C PM_CHA_D MPU_ID_80 MPU_ID_81 MPU_ID_82 MPU_ID_83 MPU_ID_84 MPU_ID_85 MPU_ID_86 MPU_ID_87 MPU_ID_88 MPU_ID_89 MPU_ID_90 MPU_ID_91 MPU_ID_92 MPU_ID_93 BMPU_ID_94 BMPU_ID_95 BMPU_ID_96 BMPU_ID_97 BMPU_ID_98 BMPU_ID_99 BMPU_ID_100 BMPU_ID_101 BMPU_ID_102 BMPU_ID_103 BMPU_ID_104 BMPU_ID_105 BMPU_ID_106 BMPU_ID_107 BMPU_ID_108 BMPU_ID_109 SUP_CCS SUP_CHA
+
+
+
+BO_ 401 EVIS_PM_CCS_A_RPDO1: 7 PM_CCS_A
+ SG_ PM_StatusCode : 0|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ PM_ErrorCode_EVSE : 8|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ PM_ErrorCode_EV : 16|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ EV_BatteryCapacity : 24|32@1+ (1,0) [0|4294967295] ""  EVIS_A
+
+BO_ 417 EVIS_PM_CCS_B_RPDO1: 7 PM_CCS_B
+ SG_ PM_StatusCode : 0|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ PM_ErrorCode_EVSE : 8|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ PM_ErrorCode_EV : 16|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ EV_BatteryCapacity : 24|32@1+ (1,0) [0|4294967295] ""  EVIS_B
+
+BO_ 409 EVIS_PM_CCS_C_RPDO1: 7 PM_CCS_C
+ SG_ PM_StatusCode : 0|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ PM_ErrorCode_EVSE : 8|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ PM_ErrorCode_EV : 16|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ EV_BatteryCapacity : 24|32@1+ (1,0) [0|4294967295] ""  EVIS_C
+
+BO_ 425 EVIS_PM_CCS_D_RPDO1: 7 PM_CCS_D
+ SG_ PM_StatusCode : 0|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ PM_ErrorCode_EVSE : 8|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ PM_ErrorCode_EV : 16|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ EV_BatteryCapacity : 24|32@1+ (1,0) [0|4294967295] ""  EVIS_D
+
+BO_ 657 EVIS_PM_CCS_A_RPDO2: 8 PM_CCS_A
+ SG_ EV_MinDcChargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A
+ SG_ EV_MaxDcChargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A
+ SG_ EV_MaxDcVoltage : 32|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A
+ SG_ EV_TargetStateOfCharge : 48|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ EV_TargetStateOfChargeBulk_CCS : 56|8@1+ (1,0) [0|255] ""  EVIS_A
+
+BO_ 673 EVIS_PM_CCS_B_RPDO2: 8 PM_CCS_B
+ SG_ EV_MinDcChargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A"  EVIS_B
+ SG_ EV_MaxDcChargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_B
+ SG_ EV_MaxDcVoltage : 32|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_B
+ SG_ EV_TargetStateOfCharge : 48|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ EV_TargetStateOfChargeBulk_CCS : 56|8@1+ (1,0) [0|255] ""  EVIS_B
+
+BO_ 665 EVIS_PM_CCS_C_RPDO2: 8 PM_CCS_C
+ SG_ EV_MinDcChargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A"  EVIS_C
+ SG_ EV_MaxDcChargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_C
+ SG_ EV_MaxDcVoltage : 32|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_C
+ SG_ EV_TargetStateOfCharge : 48|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ EV_TargetStateOfChargeBulk_CCS : 56|8@1+ (1,0) [0|255] ""  EVIS_C
+
+BO_ 681 EVIS_PM_CCS_D_RPDO2: 8 PM_CCS_D
+ SG_ EV_MinDcChargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A"  EVIS_D
+ SG_ EV_MaxDcChargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_D
+ SG_ EV_MaxDcVoltage : 32|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_D
+ SG_ EV_TargetStateOfCharge : 48|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ EV_TargetStateOfChargeBulk_CCS : 56|8@1+ (1,0) [0|255] ""  EVIS_D
+
+BO_ 913 EVIS_PM_CCS_A_RPDO3: 8 PM_CCS_A
+ SG_ EV_MaxChargeTime_CHA : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_A
+ SG_ EV_EstimatedChargeTime_CHA : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_A
+
+BO_ 929 EVIS_PM_CCS_B_RPDO3: 8 PM_CCS_B
+ SG_ EV_MaxChargeTime_CHA : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_B
+ SG_ EV_EstimatedChargeTime_CHA : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_B
+
+BO_ 921 EVIS_PM_CCS_C_RPDO3: 8 PM_CCS_C
+ SG_ EV_MaxChargeTime_CHA : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_C
+ SG_ EV_EstimatedChargeTime_CHA : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_C
+
+BO_ 937 EVIS_PM_CCS_D_RPDO3: 8 PM_CCS_D
+ SG_ EV_MaxChargeTime_CHA : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_D
+ SG_ EV_EstimatedChargeTime_CHA : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_D
+
+BO_ 1169 EVIS_PM_CCS_A_RPDO4: 6 PM_CCS_A
+ SG_ EV_TargetDcCurrent_legacy : 0|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A
+ SG_ EV_TargetDcVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A
+ SG_ EVSE_MaxOutLimitationsReachedBit : 32|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ EV_CurStateOfCharge : 40|8@1+ (1,0) [0|255] ""  EVIS_A
+
+BO_ 1185 EVIS_PM_CCS_B_RPDO4: 6 PM_CCS_B
+ SG_ EV_TargetDcCurrent_legacy : 0|16@1+ (0.01,0) [0|655.35] "A"  EVIS_B
+ SG_ EV_TargetDcVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_B
+ SG_ EVSE_MaxOutLimitationsReach_0000 : 32|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ EV_CurStateOfCharge : 40|8@1+ (1,0) [0|255] ""  EVIS_B
+
+BO_ 1177 EVIS_PM_CCS_C_RPDO4: 6 PM_CCS_C
+ SG_ EV_TargetDcCurrent_legacy : 0|16@1+ (0.01,0) [0|655.35] "A"  EVIS_C
+ SG_ EV_TargetDcVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_C
+ SG_ EVSE_MaxOutLimitationsReach_0001 : 32|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ EV_CurStateOfCharge : 40|8@1+ (1,0) [0|255] ""  EVIS_C
+
+BO_ 1193 EVIS_PM_CCS_D_RPDO4: 6 PM_CCS_D
+ SG_ EV_TargetDcCurrent_legacy : 0|16@1+ (0.01,0) [0|655.35] "A"  EVIS_D
+ SG_ EV_TargetDcVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_D
+ SG_ EVSE_MaxOutLimitationsReach_0002 : 32|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ EV_CurStateOfCharge : 40|8@1+ (1,0) [0|255] ""  EVIS_D
+
+BO_ 402 EVIS_PM_CCS_A_RPDO5: 8 PM_CCS_A
+ SG_ RemainingChargeTime : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_A
+ SG_ EV_RemainingChargeTimeToBulk_CCS : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_A
+
+BO_ 418 EVIS_PM_CCS_B_RPDO5: 8 PM_CCS_B
+ SG_ RemainingChargeTime : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_B
+ SG_ EV_RemainingChargeTimeToBulk_CCS : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_B
+
+BO_ 410 EVIS_PM_CCS_C_RPDO5: 8 PM_CCS_C
+ SG_ RemainingChargeTime : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_C
+ SG_ EV_RemainingChargeTimeToBulk_CCS : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_C
+
+BO_ 426 EVIS_PM_CCS_D_RPDO5: 8 PM_CCS_D
+ SG_ RemainingChargeTime : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_D
+ SG_ EV_RemainingChargeTimeToBulk_CCS : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_D
+
+BO_ 658 EVIS_PM_CCS_A_RPDO6: 6 PM_CCS_A
+ SG_ EVSE_StatusBits : 0|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ EV_StatusBits : 8|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ EV_FaultBits : 16|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ EVSE_ProtocolVersion : 24|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ EV_ProtocolVersion : 32|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ ToEV : 40|8@1+ (1,0) [0|255] ""  EVIS_A
+
+BO_ 674 EVIS_PM_CCS_B_RPDO6: 6 PM_CCS_B
+ SG_ EVSE_StatusBits : 0|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ EV_StatusBits : 8|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ EV_FaultBits : 16|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ EVSE_ProtocolVersion : 24|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ EV_ProtocolVersion : 32|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ ToEV : 40|8@1+ (1,0) [0|255] ""  EVIS_B
+
+BO_ 666 EVIS_PM_CCS_C_RPDO6: 6 PM_CCS_C
+ SG_ EVSE_StatusBits : 0|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ EV_StatusBits : 8|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ EV_FaultBits : 16|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ EVSE_ProtocolVersion : 24|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ EV_ProtocolVersion : 32|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ ToEV : 40|8@1+ (1,0) [0|255] ""  EVIS_C
+
+BO_ 682 EVIS_PM_CCS_D_RPDO6: 6 PM_CCS_D
+ SG_ EVSE_StatusBits : 0|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ EV_StatusBits : 8|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ EV_FaultBits : 16|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ EVSE_ProtocolVersion : 24|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ EV_ProtocolVersion : 32|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ ToEV : 40|8@1+ (1,0) [0|255] ""  EVIS_D
+
+BO_ 914 EVIS_PM_CCS_A_RPDO7: 8 PM_CCS_A
+ SG_ EVSE_StatusCode : 0|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ EV_Ready : 8|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ EV_ErrorCode : 16|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ EVSE_MaxSupportedVersion : 24|16@1+ (1,0) [0|65535] ""  EVIS_A
+ SG_ EV_MaxSupportedVersion : 40|16@1+ (1,0) [0|65535] ""  EVIS_A
+ SG_ PwmDutyRequest : 56|8@1+ (1,0) [0|255] ""  EVIS_A
+
+BO_ 930 EVIS_PM_CCS_B_RPDO7: 8 PM_CCS_B
+ SG_ EVSE_StatusCode : 0|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ EV_Ready : 8|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ EV_ErrorCode : 16|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ EVSE_MaxSupportedVersion : 24|16@1+ (1,0) [0|65535] ""  EVIS_B
+ SG_ EV_MaxSupportedVersion : 40|16@1+ (1,0) [0|65535] ""  EVIS_B
+ SG_ PwmDutyRequest : 56|8@1+ (1,0) [0|255] ""  EVIS_B
+
+BO_ 922 EVIS_PM_CCS_C_RPDO7: 8 PM_CCS_C
+ SG_ EVSE_StatusCode : 0|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ EV_Ready : 8|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ EV_ErrorCode : 16|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ EVSE_MaxSupportedVersion : 24|16@1+ (1,0) [0|65535] ""  EVIS_C
+ SG_ EV_MaxSupportedVersion : 40|16@1+ (1,0) [0|65535] ""  EVIS_C
+ SG_ PwmDutyRequest : 56|8@1+ (1,0) [0|255] ""  EVIS_C
+
+BO_ 938 EVIS_PM_CCS_D_RPDO7: 8 PM_CCS_D
+ SG_ EVSE_StatusCode : 0|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ EV_Ready : 8|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ EV_ErrorCode : 16|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ EVSE_MaxSupportedVersion : 24|16@1+ (1,0) [0|65535] ""  EVIS_D
+ SG_ EV_MaxSupportedVersion : 40|16@1+ (1,0) [0|65535] ""  EVIS_D
+ SG_ PwmDutyRequest : 56|8@1+ (1,0) [0|255] ""  EVIS_D
+
+BO_ 406 EVIS_PM_CCS_A_RPDO9: 8 PM_CCS_A
+ SG_ EV_MaxDcDischargePower : 0|32@1+ (1,0) [0|4294967295] "W"  EVIS_A
+ SG_ EV_MinDcDischargePower : 32|32@1+ (1,0) [0|4294967295] "W"  EVIS_A
+
+BO_ 422 EVIS_PM_CCS_B_RPDO9: 8 PM_CCS_B
+ SG_ EV_MaxDcDischargePower : 0|32@1+ (1,0) [0|4294967295] "W"  EVIS_B
+ SG_ EV_MinDcDischargePower : 32|32@1+ (1,0) [0|4294967295] "W"  EVIS_B
+
+BO_ 414 EVIS_PM_CCS_C_RPDO9: 8 PM_CCS_C
+ SG_ EV_MaxDcDischargePower : 0|32@1+ (1,0) [0|4294967295] "W"  EVIS_C
+ SG_ EV_MinDcDischargePower : 32|32@1+ (1,0) [0|4294967295] "W"  EVIS_C
+
+BO_ 430 EVIS_PM_CCS_D_RPDO9: 8 PM_CCS_D
+ SG_ EV_MaxDcDischargePower : 0|32@1+ (1,0) [0|4294967295] "W"  EVIS_D
+ SG_ EV_MinDcDischargePower : 32|32@1+ (1,0) [0|4294967295] "W"  EVIS_D
+
+BO_ 662 EVIS_PM_CCS_A_RPDO10: 8 PM_CCS_A
+ SG_ EV_MaxDcDischargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A
+ SG_ EV_MinDcDischargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A
+ SG_ EV_MinDcDischargeVoltage : 32|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A
+ SG_ PM_ChargeSettingWord : 48|16@1+ (1,0) [0|65535] ""  EVIS_A
+
+BO_ 678 EVIS_PM_CCS_B_RPDO10: 8 PM_CCS_B
+ SG_ EV_MaxDcDischargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A"  EVIS_B
+ SG_ EV_MinDcDischargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_B
+ SG_ EV_MinDcDischargeVoltage : 32|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_B
+ SG_ PM_ChargeSettingWord : 48|16@1+ (1,0) [0|65535] ""  EVIS_B
+
+BO_ 670 EVIS_PM_CCS_C_RPDO10: 8 PM_CCS_C
+ SG_ EV_MaxDcDischargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A"  EVIS_C
+ SG_ EV_MinDcDischargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_C
+ SG_ EV_MinDcDischargeVoltage : 32|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_C
+ SG_ PM_ChargeSettingWord : 48|16@1+ (1,0) [0|65535] ""  EVIS_C
+
+BO_ 686 EVIS_PM_CCS_D_RPDO10: 8 PM_CCS_D
+ SG_ EV_MaxDcDischargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A"  EVIS_D
+ SG_ EV_MinDcDischargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_D
+ SG_ EV_MinDcDischargeVoltage : 32|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_D
+ SG_ PM_ChargeSettingWord : 48|16@1+ (1,0) [0|65535] ""  EVIS_D
+
+BO_ 918 EVIS_PM_CCS_A_RPDO11: 8 PM_CCS_A
+ SG_ EV_MinRemainingDischargeCapacity : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_A
+ SG_ EV_MaxRemainingDischargeCapacity : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_A
+
+BO_ 934 EVIS_PM_CCS_B_RPDO11: 8 PM_CCS_B
+ SG_ EV_MinRemainingDischargeCapacity : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_B
+ SG_ EV_MaxRemainingDischargeCapacity : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_B
+
+BO_ 926 EVIS_PM_CCS_C_RPDO11: 8 PM_CCS_C
+ SG_ EV_MinRemainingDischargeCapacity : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_C
+ SG_ EV_MaxRemainingDischargeCapacity : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_C
+
+BO_ 942 EVIS_PM_CCS_D_RPDO11: 8 PM_CCS_D
+ SG_ EV_MinRemainingDischargeCapacity : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_D
+ SG_ EV_MaxRemainingDischargeCapacity : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_D
+
+BO_ 1174 EVIS_PM_CCS_A_RPDO12: 8 PM_CCS_A
+ SG_ EV_TargetDcCurrent : 0|32@1- (0.01,0) [-21474836.48|21474836.47] "A"  EVIS_A
+ SG_ EV_AvailableEnergy : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_A
+
+BO_ 1190 EVIS_PM_CCS_B_RPDO12: 8 PM_CCS_B
+ SG_ EV_TargetDcCurrent : 0|32@1- (0.01,0) [-21474836.48|21474836.47] "A"  EVIS_B
+ SG_ EV_AvailableEnergy : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_B
+
+BO_ 1182 EVIS_PM_CCS_C_RPDO12: 8 PM_CCS_C
+ SG_ EV_TargetDcCurrent : 0|32@1- (0.01,0) [-21474836.48|21474836.47] "A"  EVIS_C
+ SG_ EV_AvailableEnergy : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_C
+
+BO_ 1198 EVIS_PM_CCS_D_RPDO12: 8 PM_CCS_D
+ SG_ EV_TargetDcCurrent : 0|32@1- (0.01,0) [-21474836.48|21474836.47] "A"  EVIS_D
+ SG_ EV_AvailableEnergy : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_D
+
+BO_ 403 EVIS_PM_CHA_A_RPDO1: 7 PM_CHA_A
+ SG_ PM_StatusCode : 0|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ PM_ErrorCode_EVSE : 8|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ PM_ErrorCode_EV : 16|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ EV_BatteryCapacity : 24|32@1+ (1,0) [0|4294967295] ""  EVIS_A
+
+BO_ 419 EVIS_PM_CHA_B_RPDO1: 7 PM_CHA_B
+ SG_ PM_StatusCode : 0|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ PM_ErrorCode_EVSE : 8|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ PM_ErrorCode_EV : 16|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ EV_BatteryCapacity : 24|32@1+ (1,0) [0|4294967295] ""  EVIS_B
+
+BO_ 411 EVIS_PM_CHA_C_RPDO1: 7 PM_CHA_C
+ SG_ PM_StatusCode : 0|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ PM_ErrorCode_EVSE : 8|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ PM_ErrorCode_EV : 16|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ EV_BatteryCapacity : 24|32@1+ (1,0) [0|4294967295] ""  EVIS_C
+
+BO_ 427 EVIS_PM_CHA_D_RPDO1: 7 PM_CHA_D
+ SG_ PM_StatusCode : 0|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ PM_ErrorCode_EVSE : 8|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ PM_ErrorCode_EV : 16|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ EV_BatteryCapacity : 24|32@1+ (1,0) [0|4294967295] ""  EVIS_D
+
+BO_ 659 EVIS_PM_CHA_A_RPDO2: 8 PM_CHA_A
+ SG_ EV_MinDcChargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A
+ SG_ EV_MaxDcChargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A
+ SG_ EV_MaxDcVoltage : 32|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A
+ SG_ EV_TargetStateOfCharge : 48|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ EV_TargetStateOfChargeBulk_CCS : 56|8@1+ (1,0) [0|255] ""  EVIS_A
+
+BO_ 675 EVIS_PM_CHA_B_RPDO2: 8 PM_CHA_B
+ SG_ EV_MinDcChargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A"  EVIS_B
+ SG_ EV_MaxDcChargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_B
+ SG_ EV_MaxDcVoltage : 32|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_B
+ SG_ EV_TargetStateOfCharge : 48|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ EV_TargetStateOfChargeBulk_CCS : 56|8@1+ (1,0) [0|255] ""  EVIS_B
+
+BO_ 667 EVIS_PM_CHA_C_RPDO2: 8 PM_CHA_C
+ SG_ EV_MinDcChargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A"  EVIS_C
+ SG_ EV_MaxDcChargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_C
+ SG_ EV_MaxDcVoltage : 32|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_C
+ SG_ EV_TargetStateOfCharge : 48|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ EV_TargetStateOfChargeBulk_CCS : 56|8@1+ (1,0) [0|255] ""  EVIS_C
+
+BO_ 683 EVIS_PM_CHA_D_RPDO2: 8 PM_CHA_D
+ SG_ EV_MinDcChargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A"  EVIS_D
+ SG_ EV_MaxDcChargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_D
+ SG_ EV_MaxDcVoltage : 32|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_D
+ SG_ EV_TargetStateOfCharge : 48|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ EV_TargetStateOfChargeBulk_CCS : 56|8@1+ (1,0) [0|255] ""  EVIS_D
+
+BO_ 915 EVIS_PM_CHA_A_RPDO3: 8 PM_CHA_A
+ SG_ EV_MaxChargeTime_CHA : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_A
+ SG_ EV_EstimatedChargeTime_CHA : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_A
+
+BO_ 931 EVIS_PM_CHA_B_RPDO3: 8 PM_CHA_B
+ SG_ EV_MaxChargeTime_CHA : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_B
+ SG_ EV_EstimatedChargeTime_CHA : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_B
+
+BO_ 923 EVIS_PM_CHA_C_RPDO3: 8 PM_CHA_C
+ SG_ EV_MaxChargeTime_CHA : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_C
+ SG_ EV_EstimatedChargeTime_CHA : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_C
+
+BO_ 939 EVIS_PM_CHA_D_RPDO3: 8 PM_CHA_D
+ SG_ EV_MaxChargeTime_CHA : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_D
+ SG_ EV_EstimatedChargeTime_CHA : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_D
+
+BO_ 1171 EVIS_PM_CHA_A_RPDO4: 6 PM_CHA_A
+ SG_ EV_TargetDcCurrent_legacy : 0|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A
+ SG_ EV_TargetDcVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A
+ SG_ EVSE_MaxOutLimitationsReach_0003 : 32|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ EV_CurStateOfCharge : 40|8@1+ (1,0) [0|255] ""  EVIS_A
+
+BO_ 1187 EVIS_PM_CHA_B_RPDO4: 6 PM_CHA_B
+ SG_ EV_TargetDcCurrent_legacy : 0|16@1+ (0.01,0) [0|655.35] "A"  EVIS_B
+ SG_ EV_TargetDcVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_B
+ SG_ EVSE_MaxOutLimitationsReach_0004 : 32|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ EV_CurStateOfCharge : 40|8@1+ (1,0) [0|255] ""  EVIS_B
+
+BO_ 1179 EVIS_PM_CHA_C_RPDO4: 6 PM_CHA_C
+ SG_ EV_TargetDcCurrent_legacy : 0|16@1+ (0.01,0) [0|655.35] "A"  EVIS_C
+ SG_ EV_TargetDcVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_C
+ SG_ EVSE_MaxOutLimitationsReach_0005 : 32|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ EV_CurStateOfCharge : 40|8@1+ (1,0) [0|255] ""  EVIS_C
+
+BO_ 1195 EVIS_PM_CHA_D_RPDO4: 6 PM_CHA_D
+ SG_ EV_TargetDcCurrent_legacy : 0|16@1+ (0.01,0) [0|655.35] "A"  EVIS_D
+ SG_ EV_TargetDcVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_D
+ SG_ EVSE_MaxOutLimitationsReach_0006 : 32|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ EV_CurStateOfCharge : 40|8@1+ (1,0) [0|255] ""  EVIS_D
+
+BO_ 404 EVIS_PM_CHA_A_RPDO5: 8 PM_CHA_A
+ SG_ RemainingChargeTime : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_A
+ SG_ EV_RemainingChargeTimeToBulk_CCS : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_A
+
+BO_ 420 EVIS_PM_CHA_B_RPDO5: 8 PM_CHA_B
+ SG_ RemainingChargeTime : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_B
+ SG_ EV_RemainingChargeTimeToBulk_CCS : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_B
+
+BO_ 412 EVIS_PM_CHA_C_RPDO5: 8 PM_CHA_C
+ SG_ RemainingChargeTime : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_C
+ SG_ EV_RemainingChargeTimeToBulk_CCS : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_C
+
+BO_ 428 EVIS_PM_CHA_D_RPDO5: 8 PM_CHA_D
+ SG_ RemainingChargeTime : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_D
+ SG_ EV_RemainingChargeTimeToBulk_CCS : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_D
+
+BO_ 660 EVIS_PM_CHA_A_RPDO6: 6 PM_CHA_A
+ SG_ EVSE_StatusBits : 0|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ EV_StatusBits : 8|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ EV_FaultBits : 16|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ EVSE_ProtocolVersion : 24|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ EV_ProtocolVersion : 32|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ ToEV : 40|8@1+ (1,0) [0|255] ""  EVIS_A
+
+BO_ 676 EVIS_PM_CHA_B_RPDO6: 6 PM_CHA_B
+ SG_ EVSE_StatusBits : 0|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ EV_StatusBits : 8|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ EV_FaultBits : 16|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ EVSE_ProtocolVersion : 24|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ EV_ProtocolVersion : 32|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ ToEV : 40|8@1+ (1,0) [0|255] ""  EVIS_B
+
+BO_ 668 EVIS_PM_CHA_C_RPDO6: 6 PM_CHA_C
+ SG_ EVSE_StatusBits : 0|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ EV_StatusBits : 8|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ EV_FaultBits : 16|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ EVSE_ProtocolVersion : 24|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ EV_ProtocolVersion : 32|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ ToEV : 40|8@1+ (1,0) [0|255] ""  EVIS_C
+
+BO_ 684 EVIS_PM_CHA_D_RPDO6: 6 PM_CHA_D
+ SG_ EVSE_StatusBits : 0|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ EV_StatusBits : 8|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ EV_FaultBits : 16|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ EVSE_ProtocolVersion : 24|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ EV_ProtocolVersion : 32|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ ToEV : 40|8@1+ (1,0) [0|255] ""  EVIS_D
+
+BO_ 916 EVIS_PM_CHA_A_RPDO7: 8 PM_CHA_A
+ SG_ EVSE_StatusCode : 0|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ EV_Ready : 8|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ EV_ErrorCode : 16|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ EVSE_MaxSupportedVersion : 24|16@1+ (1,0) [0|65535] ""  EVIS_A
+ SG_ EV_MaxSupportedVersion : 40|16@1+ (1,0) [0|65535] ""  EVIS_A
+ SG_ PwmDutyRequest : 56|8@1+ (1,0) [0|255] ""  EVIS_A
+
+BO_ 932 EVIS_PM_CHA_B_RPDO7: 8 PM_CHA_B
+ SG_ EVSE_StatusCode : 0|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ EV_Ready : 8|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ EV_ErrorCode : 16|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ EVSE_MaxSupportedVersion : 24|16@1+ (1,0) [0|65535] ""  EVIS_B
+ SG_ EV_MaxSupportedVersion : 40|16@1+ (1,0) [0|65535] ""  EVIS_B
+ SG_ PwmDutyRequest : 56|8@1+ (1,0) [0|255] ""  EVIS_B
+
+BO_ 924 EVIS_PM_CHA_C_RPDO7: 8 PM_CHA_C
+ SG_ EVSE_StatusCode : 0|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ EV_Ready : 8|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ EV_ErrorCode : 16|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ EVSE_MaxSupportedVersion : 24|16@1+ (1,0) [0|65535] ""  EVIS_C
+ SG_ EV_MaxSupportedVersion : 40|16@1+ (1,0) [0|65535] ""  EVIS_C
+ SG_ PwmDutyRequest : 56|8@1+ (1,0) [0|255] ""  EVIS_C
+
+BO_ 940 EVIS_PM_CHA_D_RPDO7: 8 PM_CHA_D
+ SG_ EVSE_StatusCode : 0|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ EV_Ready : 8|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ EV_ErrorCode : 16|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ EVSE_MaxSupportedVersion : 24|16@1+ (1,0) [0|65535] ""  EVIS_D
+ SG_ EV_MaxSupportedVersion : 40|16@1+ (1,0) [0|65535] ""  EVIS_D
+ SG_ PwmDutyRequest : 56|8@1+ (1,0) [0|255] ""  EVIS_D
+
+BO_ 464 EVIS_MPU_ID80_RPDO1: 6 MPU_ID_80
+ SG_ StatusWord : 0|16@1+ (1,0) [0|65535] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ FaultWord : 16|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 720 EVIS_MPU_ID80_RPDO2: 8 MPU_ID_80
+ SG_ GridVoltageRMS : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridCurrentRMS : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutAvailableCurrent : 48|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 976 EVIS_MPU_ID80_RPDO3: 8 MPU_ID_80
+ SG_ OutputVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxGridCurrent : 48|16@1- (0.01,0) [-327.68|327.67] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1232 EVIS_MPU_ID80_RPDO4: 8 MPU_ID_80
+ SG_ MinOutVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutCurrent : 32|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutPower : 48|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 465 EVIS_MPU_ID81_RPDO1: 6 MPU_ID_81
+ SG_ StatusWord : 0|16@1+ (1,0) [0|65535] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ FaultWord : 16|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 721 EVIS_MPU_ID81_RPDO2: 8 MPU_ID_81
+ SG_ GridVoltageRMS : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridCurrentRMS : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutAvailableCurrent : 48|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 977 EVIS_MPU_ID81_RPDO3: 8 MPU_ID_81
+ SG_ OutputVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxGridCurrent : 48|16@1- (0.01,0) [-327.68|327.67] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1233 EVIS_MPU_ID81_RPDO4: 8 MPU_ID_81
+ SG_ MinOutVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutCurrent : 32|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutPower : 48|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 466 EVIS_MPU_ID82_RPDO1: 6 MPU_ID_82
+ SG_ StatusWord : 0|16@1+ (1,0) [0|65535] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ FaultWord : 16|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 722 EVIS_MPU_ID82_RPDO2: 8 MPU_ID_82
+ SG_ GridVoltageRMS : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridCurrentRMS : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutAvailableCurrent : 48|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 978 EVIS_MPU_ID82_RPDO3: 8 MPU_ID_82
+ SG_ OutputVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxGridCurrent : 48|16@1- (0.01,0) [-327.68|327.67] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1234 EVIS_MPU_ID82_RPDO4: 8 MPU_ID_82
+ SG_ MinOutVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutCurrent : 32|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutPower : 48|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 467 EVIS_MPU_ID83_RPDO1: 6 MPU_ID_83
+ SG_ StatusWord : 0|16@1+ (1,0) [0|65535] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ FaultWord : 16|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 723 EVIS_MPU_ID83_RPDO2: 8 MPU_ID_83
+ SG_ GridVoltageRMS : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridCurrentRMS : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutAvailableCurrent : 48|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 979 EVIS_MPU_ID83_RPDO3: 8 MPU_ID_83
+ SG_ OutputVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxGridCurrent : 48|16@1- (0.01,0) [-327.68|327.67] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1235 EVIS_MPU_ID83_RPDO4: 8 MPU_ID_83
+ SG_ MinOutVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutCurrent : 32|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutPower : 48|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 468 EVIS_MPU_ID84_RPDO1: 6 MPU_ID_84
+ SG_ StatusWord : 0|16@1+ (1,0) [0|65535] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ FaultWord : 16|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 724 EVIS_MPU_ID84_RPDO2: 8 MPU_ID_84
+ SG_ GridVoltageRMS : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridCurrentRMS : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutAvailableCurrent : 48|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 980 EVIS_MPU_ID84_RPDO3: 8 MPU_ID_84
+ SG_ OutputVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxGridCurrent : 48|16@1- (0.01,0) [-327.68|327.67] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1236 EVIS_MPU_ID84_RPDO4: 8 MPU_ID_84
+ SG_ MinOutVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutCurrent : 32|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutPower : 48|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 469 EVIS_MPU_ID85_RPDO1: 6 MPU_ID_85
+ SG_ StatusWord : 0|16@1+ (1,0) [0|65535] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ FaultWord : 16|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 725 EVIS_MPU_ID85_RPDO2: 8 MPU_ID_85
+ SG_ GridVoltageRMS : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridCurrentRMS : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutAvailableCurrent : 48|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 981 EVIS_MPU_ID85_RPDO3: 8 MPU_ID_85
+ SG_ OutputVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxGridCurrent : 48|16@1- (0.01,0) [-327.68|327.67] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1237 EVIS_MPU_ID85_RPDO4: 8 MPU_ID_85
+ SG_ MinOutVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutCurrent : 32|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutPower : 48|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 470 EVIS_MPU_ID86_RPDO1: 6 MPU_ID_86
+ SG_ StatusWord : 0|16@1+ (1,0) [0|65535] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ FaultWord : 16|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 726 EVIS_MPU_ID86_RPDO2: 8 MPU_ID_86
+ SG_ GridVoltageRMS : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridCurrentRMS : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutAvailableCurrent : 48|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 982 EVIS_MPU_ID86_RPDO3: 8 MPU_ID_86
+ SG_ OutputVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxGridCurrent : 48|16@1- (0.01,0) [-327.68|327.67] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1238 EVIS_MPU_ID86_RPDO4: 8 MPU_ID_86
+ SG_ MinOutVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutCurrent : 32|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutPower : 48|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 471 EVIS_MPU_ID87_RPDO1: 6 MPU_ID_87
+ SG_ StatusWord : 0|16@1+ (1,0) [0|65535] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ FaultWord : 16|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 727 EVIS_MPU_ID87_RPDO2: 8 MPU_ID_87
+ SG_ GridVoltageRMS : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridCurrentRMS : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutAvailableCurrent : 48|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 983 EVIS_MPU_ID87_RPDO3: 8 MPU_ID_87
+ SG_ OutputVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxGridCurrent : 48|16@1- (0.01,0) [-327.68|327.67] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1239 EVIS_MPU_ID87_RPDO4: 8 MPU_ID_87
+ SG_ MinOutVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutCurrent : 32|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutPower : 48|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 472 EVIS_MPU_ID88_RPDO1: 6 MPU_ID_88
+ SG_ StatusWord : 0|16@1+ (1,0) [0|65535] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ FaultWord : 16|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 728 EVIS_MPU_ID88_RPDO2: 8 MPU_ID_88
+ SG_ GridVoltageRMS : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridCurrentRMS : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutAvailableCurrent : 48|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 984 EVIS_MPU_ID88_RPDO3: 8 MPU_ID_88
+ SG_ OutputVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxGridCurrent : 48|16@1- (0.01,0) [-327.68|327.67] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1240 EVIS_MPU_ID88_RPDO4: 8 MPU_ID_88
+ SG_ MinOutVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutCurrent : 32|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutPower : 48|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 473 EVIS_MPU_ID89_RPDO1: 6 MPU_ID_89
+ SG_ StatusWord : 0|16@1+ (1,0) [0|65535] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ FaultWord : 16|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 729 EVIS_MPU_ID89_RPDO2: 8 MPU_ID_89
+ SG_ GridVoltageRMS : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridCurrentRMS : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutAvailableCurrent : 48|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 985 EVIS_MPU_ID89_RPDO3: 8 MPU_ID_89
+ SG_ OutputVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxGridCurrent : 48|16@1- (0.01,0) [-327.68|327.67] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1241 EVIS_MPU_ID89_RPDO4: 8 MPU_ID_89
+ SG_ MinOutVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutCurrent : 32|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutPower : 48|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 474 EVIS_MPU_ID90_RPDO1: 6 MPU_ID_90
+ SG_ StatusWord : 0|16@1+ (1,0) [0|65535] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ FaultWord : 16|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 730 EVIS_MPU_ID90_RPDO2: 8 MPU_ID_90
+ SG_ GridVoltageRMS : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridCurrentRMS : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutAvailableCurrent : 48|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 986 EVIS_MPU_ID90_RPDO3: 8 MPU_ID_90
+ SG_ OutputVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxGridCurrent : 48|16@1- (0.01,0) [-327.68|327.67] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1242 EVIS_MPU_ID90_RPDO4: 8 MPU_ID_90
+ SG_ MinOutVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutCurrent : 32|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutPower : 48|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 475 EVIS_MPU_ID91_RPDO1: 6 MPU_ID_91
+ SG_ StatusWord : 0|16@1+ (1,0) [0|65535] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ FaultWord : 16|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 731 EVIS_MPU_ID91_RPDO2: 8 MPU_ID_91
+ SG_ GridVoltageRMS : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridCurrentRMS : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutAvailableCurrent : 48|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 987 EVIS_MPU_ID91_RPDO3: 8 MPU_ID_91
+ SG_ OutputVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxGridCurrent : 48|16@1- (0.01,0) [-327.68|327.67] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1243 EVIS_MPU_ID91_RPDO4: 8 MPU_ID_91
+ SG_ MinOutVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutCurrent : 32|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutPower : 48|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 476 EVIS_MPU_ID92_RPDO1: 6 MPU_ID_92
+ SG_ StatusWord : 0|16@1+ (1,0) [0|65535] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ FaultWord : 16|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 732 EVIS_MPU_ID92_RPDO2: 8 MPU_ID_92
+ SG_ GridVoltageRMS : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridCurrentRMS : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutAvailableCurrent : 48|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 988 EVIS_MPU_ID92_RPDO3: 8 MPU_ID_92
+ SG_ OutputVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxGridCurrent : 48|16@1- (0.01,0) [-327.68|327.67] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1244 EVIS_MPU_ID92_RPDO4: 8 MPU_ID_92
+ SG_ MinOutVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutCurrent : 32|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutPower : 48|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 477 EVIS_MPU_ID93_RPDO1: 6 MPU_ID_93
+ SG_ StatusWord : 0|16@1+ (1,0) [0|65535] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ FaultWord : 16|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 733 EVIS_MPU_ID93_RPDO2: 8 MPU_ID_93
+ SG_ GridVoltageRMS : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridCurrentRMS : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ GridPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutAvailableCurrent : 48|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 989 EVIS_MPU_ID93_RPDO3: 8 MPU_ID_93
+ SG_ OutputVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ OutputPower : 32|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxGridCurrent : 48|16@1- (0.01,0) [-327.68|327.67] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1245 EVIS_MPU_ID93_RPDO4: 8 MPU_ID_93
+ SG_ MinOutVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutCurrent : 32|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ MaxOutPower : 48|16@1+ (1,0) [0|65535] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 478 EVIS_BMPU_ID94_RPDO1: 8 BMPU_ID_94
+ SG_ current_state : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ critical_fault_word : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 734 EVIS_BMPU_ID94_RPDO2: 8 BMPU_ID_94
+ SG_ v_batt_max : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt_max : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid_max : 32|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid_max : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 958 EVIS_BMPU_ID94_RPDO5: 8 BMPU_ID_94
+ SG_ v_grid : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ Q_grid : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1214 EVIS_BMPU_ID94_RPDO6: 8 BMPU_ID_94
+ SG_ v_batt : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_batt : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ available_i_batt : 48|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 479 EVIS_BMPU_ID95_RPDO1: 8 BMPU_ID_95
+ SG_ current_state : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ critical_fault_word : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 735 EVIS_BMPU_ID95_RPDO2: 8 BMPU_ID_95
+ SG_ v_batt_max : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt_max : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid_max : 32|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid_max : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 959 EVIS_BMPU_ID95_RPDO5: 8 BMPU_ID_95
+ SG_ v_grid : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ Q_grid : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1215 EVIS_BMPU_ID95_RPDO6: 8 BMPU_ID_95
+ SG_ v_batt : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_batt : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ available_i_batt : 48|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 480 EVIS_BMPU_ID96_RPDO1: 8 BMPU_ID_96
+ SG_ current_state : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ critical_fault_word : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 736 EVIS_BMPU_ID96_RPDO2: 8 BMPU_ID_96
+ SG_ v_batt_max : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt_max : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid_max : 32|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid_max : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 960 EVIS_BMPU_ID96_RPDO5: 8 BMPU_ID_96
+ SG_ v_grid : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ Q_grid : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1216 EVIS_BMPU_ID96_RPDO6: 8 BMPU_ID_96
+ SG_ v_batt : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_batt : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ available_i_batt : 48|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 481 EVIS_BMPU_ID97_RPDO1: 8 BMPU_ID_97
+ SG_ current_state : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ critical_fault_word : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 737 EVIS_BMPU_ID97_RPDO2: 8 BMPU_ID_97
+ SG_ v_batt_max : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt_max : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid_max : 32|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid_max : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 961 EVIS_BMPU_ID97_RPDO5: 8 BMPU_ID_97
+ SG_ v_grid : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ Q_grid : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1217 EVIS_BMPU_ID97_RPDO6: 8 BMPU_ID_97
+ SG_ v_batt : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_batt : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ available_i_batt : 48|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 482 EVIS_BMPU_ID98_RPDO1: 8 BMPU_ID_98
+ SG_ current_state : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ critical_fault_word : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 738 EVIS_BMPU_ID98_RPDO2: 8 BMPU_ID_98
+ SG_ v_batt_max : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt_max : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid_max : 32|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid_max : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 962 EVIS_BMPU_ID98_RPDO5: 8 BMPU_ID_98
+ SG_ v_grid : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ Q_grid : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1218 EVIS_BMPU_ID98_RPDO6: 8 BMPU_ID_98
+ SG_ v_batt : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_batt : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ available_i_batt : 48|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 483 EVIS_BMPU_ID99_RPDO1: 8 BMPU_ID_99
+ SG_ current_state : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ critical_fault_word : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 739 EVIS_BMPU_ID99_RPDO2: 8 BMPU_ID_99
+ SG_ v_batt_max : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt_max : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid_max : 32|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid_max : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 963 EVIS_BMPU_ID99_RPDO5: 8 BMPU_ID_99
+ SG_ v_grid : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ Q_grid : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1219 EVIS_BMPU_ID99_RPDO6: 8 BMPU_ID_99
+ SG_ v_batt : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_batt : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ available_i_batt : 48|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 484 EVIS_BMPU_ID100_RPDO1: 8 BMPU_ID_100
+ SG_ current_state : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ critical_fault_word : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 740 EVIS_BMPU_ID100_RPDO2: 8 BMPU_ID_100
+ SG_ v_batt_max : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt_max : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid_max : 32|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid_max : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 964 EVIS_BMPU_ID100_RPDO5: 8 BMPU_ID_100
+ SG_ v_grid : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ Q_grid : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1220 EVIS_BMPU_ID100_RPDO6: 8 BMPU_ID_100
+ SG_ v_batt : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_batt : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ available_i_batt : 48|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 485 EVIS_BMPU_ID101_RPDO1: 8 BMPU_ID_101
+ SG_ current_state : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ critical_fault_word : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 741 EVIS_BMPU_ID101_RPDO2: 8 BMPU_ID_101
+ SG_ v_batt_max : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt_max : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid_max : 32|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid_max : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 965 EVIS_BMPU_ID101_RPDO5: 8 BMPU_ID_101
+ SG_ v_grid : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ Q_grid : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1221 EVIS_BMPU_ID101_RPDO6: 8 BMPU_ID_101
+ SG_ v_batt : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_batt : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ available_i_batt : 48|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 486 EVIS_BMPU_ID102_RPDO1: 8 BMPU_ID_102
+ SG_ current_state : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ critical_fault_word : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 742 EVIS_BMPU_ID102_RPDO2: 8 BMPU_ID_102
+ SG_ v_batt_max : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt_max : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid_max : 32|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid_max : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 966 EVIS_BMPU_ID102_RPDO5: 8 BMPU_ID_102
+ SG_ v_grid : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ Q_grid : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1222 EVIS_BMPU_ID102_RPDO6: 8 BMPU_ID_102
+ SG_ v_batt : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_batt : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ available_i_batt : 48|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 487 EVIS_BMPU_ID103_RPDO1: 8 BMPU_ID_103
+ SG_ current_state : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ critical_fault_word : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 743 EVIS_BMPU_ID103_RPDO2: 8 BMPU_ID_103
+ SG_ v_batt_max : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt_max : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid_max : 32|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid_max : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 967 EVIS_BMPU_ID103_RPDO5: 8 BMPU_ID_103
+ SG_ v_grid : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ Q_grid : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1223 EVIS_BMPU_ID103_RPDO6: 8 BMPU_ID_103
+ SG_ v_batt : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_batt : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ available_i_batt : 48|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 488 EVIS_BMPU_ID104_RPDO1: 8 BMPU_ID_104
+ SG_ current_state : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ critical_fault_word : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 744 EVIS_BMPU_ID104_RPDO2: 8 BMPU_ID_104
+ SG_ v_batt_max : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt_max : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid_max : 32|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid_max : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 968 EVIS_BMPU_ID104_RPDO5: 8 BMPU_ID_104
+ SG_ v_grid : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ Q_grid : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1224 EVIS_BMPU_ID104_RPDO6: 8 BMPU_ID_104
+ SG_ v_batt : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_batt : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ available_i_batt : 48|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 489 EVIS_BMPU_ID105_RPDO1: 8 BMPU_ID_105
+ SG_ current_state : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ critical_fault_word : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 745 EVIS_BMPU_ID105_RPDO2: 8 BMPU_ID_105
+ SG_ v_batt_max : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt_max : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid_max : 32|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid_max : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 969 EVIS_BMPU_ID105_RPDO5: 8 BMPU_ID_105
+ SG_ v_grid : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ Q_grid : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1225 EVIS_BMPU_ID105_RPDO6: 8 BMPU_ID_105
+ SG_ v_batt : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_batt : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ available_i_batt : 48|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 490 EVIS_BMPU_ID106_RPDO1: 8 BMPU_ID_106
+ SG_ current_state : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ critical_fault_word : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 746 EVIS_BMPU_ID106_RPDO2: 8 BMPU_ID_106
+ SG_ v_batt_max : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt_max : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid_max : 32|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid_max : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 970 EVIS_BMPU_ID106_RPDO5: 8 BMPU_ID_106
+ SG_ v_grid : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ Q_grid : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1226 EVIS_BMPU_ID106_RPDO6: 8 BMPU_ID_106
+ SG_ v_batt : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_batt : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ available_i_batt : 48|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 491 EVIS_BMPU_ID107_RPDO1: 8 BMPU_ID_107
+ SG_ current_state : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ critical_fault_word : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 747 EVIS_BMPU_ID107_RPDO2: 8 BMPU_ID_107
+ SG_ v_batt_max : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt_max : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid_max : 32|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid_max : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 971 EVIS_BMPU_ID107_RPDO5: 8 BMPU_ID_107
+ SG_ v_grid : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ Q_grid : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1227 EVIS_BMPU_ID107_RPDO6: 8 BMPU_ID_107
+ SG_ v_batt : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_batt : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ available_i_batt : 48|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 492 EVIS_BMPU_ID108_RPDO1: 8 BMPU_ID_108
+ SG_ current_state : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ critical_fault_word : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 748 EVIS_BMPU_ID108_RPDO2: 8 BMPU_ID_108
+ SG_ v_batt_max : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt_max : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid_max : 32|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid_max : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 972 EVIS_BMPU_ID108_RPDO5: 8 BMPU_ID_108
+ SG_ v_grid : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ Q_grid : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1228 EVIS_BMPU_ID108_RPDO6: 8 BMPU_ID_108
+ SG_ v_batt : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_batt : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ available_i_batt : 48|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 493 EVIS_BMPU_ID109_RPDO1: 8 BMPU_ID_109
+ SG_ current_state : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ critical_fault_word : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 749 EVIS_BMPU_ID109_RPDO2: 8 BMPU_ID_109
+ SG_ v_batt_max : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt_max : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid_max : 32|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid_max : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 973 EVIS_BMPU_ID109_RPDO5: 8 BMPU_ID_109
+ SG_ v_grid : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_grid : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_grid : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ Q_grid : 48|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 1229 EVIS_BMPU_ID109_RPDO6: 8 BMPU_ID_109
+ SG_ v_batt : 0|16@1- (0.1,0) [-3276.8|3276.7] "V"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ i_batt : 16|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ P_batt : 32|16@1- (10,0) [-327680|327670] "W"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+ SG_ available_i_batt : 48|16@1- (0.1,0) [-3276.8|3276.7] "A"  EVIS_A,EVIS_B,EVIS_C,EVIS_D
+
+BO_ 528 EVIS_A_SUP_RPDO1: 8 SUP_CCS
+ SG_ SUP_RequestCode : 0|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ PowerUnitsAllocationTarget_undeb : 8|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ PowerUnitsAllocationCurrent_unde : 16|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ SUP_ErrorCode : 24|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ SUP_MaxDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  EVIS_A
+
+BO_ 544 EVIS_B_SUP_RPDO1: 8 SUP_CCS
+ SG_ SUP_RequestCode : 0|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ PowerUnitsAllocationTarget__0000 : 8|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ PowerUnitsAllocationCurrent_0000 : 16|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ SUP_ErrorCode : 24|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ SUP_MaxDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  EVIS_B
+
+BO_ 536 EVIS_C_SUP_RPDO1: 8 SUP_CCS
+ SG_ SUP_RequestCode : 0|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ PowerUnitsAllocationTarget__0001 : 8|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ PowerUnitsAllocationCurrent_0001 : 16|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ SUP_ErrorCode : 24|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ SUP_MaxDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  EVIS_C
+
+BO_ 552 EVIS_D_SUP_RPDO1: 8 SUP_CCS
+ SG_ SUP_RequestCode : 0|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ PowerUnitsAllocationTarget__0002 : 8|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ PowerUnitsAllocationCurrent_0002 : 16|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ SUP_ErrorCode : 24|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ SUP_MaxDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  EVIS_D
+
+BO_ 784 EVIS_A_SUP_RPDO2: 7 SUP_CCS
+ SG_ SUP_MaxDcChargeVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A
+ SG_ SUP_MaxDcChargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A
+ SG_ SUP_MaxAcChargeCurrent : 32|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A
+ SG_ SUP_External_IMD_Insulation_Stat : 48|8@1+ (1,0) [0|255] ""  EVIS_A
+
+BO_ 800 EVIS_B_SUP_RPDO2: 7 SUP_CCS
+ SG_ SUP_MaxDcChargeVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_B
+ SG_ SUP_MaxDcChargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_B
+ SG_ SUP_MaxAcChargeCurrent : 32|16@1+ (0.01,0) [0|655.35] "A"  EVIS_B
+ SG_ SUP_External_IMD_Insulation_0000 : 48|8@1+ (1,0) [0|255] ""  EVIS_B
+
+BO_ 792 EVIS_C_SUP_RPDO2: 7 SUP_CCS
+ SG_ SUP_MaxDcChargeVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_C
+ SG_ SUP_MaxDcChargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_C
+ SG_ SUP_MaxAcChargeCurrent : 32|16@1+ (0.01,0) [0|655.35] "A"  EVIS_C
+ SG_ SUP_External_IMD_Insulation_0001 : 48|8@1+ (1,0) [0|255] ""  EVIS_C
+
+BO_ 808 EVIS_D_SUP_RPDO2: 7 SUP_CCS
+ SG_ SUP_MaxDcChargeVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_D
+ SG_ SUP_MaxDcChargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_D
+ SG_ SUP_MaxAcChargeCurrent : 32|16@1+ (0.01,0) [0|655.35] "A"  EVIS_D
+ SG_ SUP_External_IMD_Insulation_0002 : 48|8@1+ (1,0) [0|255] ""  EVIS_D
+
+BO_ 533 EVIS_A_SUP_RPDO3: 8 SUP_CCS
+ SG_ PowerUnitsAllocationTarget__0003 : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_A
+ SG_ PowerUnitsAllocationCurrent_0003 : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_A
+
+BO_ 549 EVIS_B_SUP_RPDO3: 8 SUP_CCS
+ SG_ PowerUnitsAllocationTarget__0004 : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_B
+ SG_ PowerUnitsAllocationCurrent_0004 : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_B
+
+BO_ 541 EVIS_C_SUP_RPDO3: 8 SUP_CCS
+ SG_ PowerUnitsAllocationTarget__0005 : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_C
+ SG_ PowerUnitsAllocationCurrent_0005 : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_C
+
+BO_ 557 EVIS_D_SUP_RPDO3: 8 SUP_CCS
+ SG_ PowerUnitsAllocationTarget__0006 : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_D
+ SG_ PowerUnitsAllocationCurrent_0006 : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_D
+
+BO_ 522 EVIS_A_SUP_RPDO4: 6 SUP_CCS
+ SG_ SUP_MaxDcDischargePower : 32|16@1+ (1,0) [0|65535] "W" EVIS_A
+ SG_ SUP_MaxDcDischargeVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V" EVIS_A
+ SG_ SUP_MaxDcDischargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A" EVIS_A
+
+BO_ 523 EVIS_B_SUP_RPDO4: 6 SUP_CCS
+ SG_ SUP_MaxDcDischargePower : 32|16@1+ (1,0) [0|65535] "W" EVIS_B
+ SG_ SUP_MaxDcDischargeVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V" EVIS_B
+ SG_ SUP_MaxDcDischargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A" EVIS_B
+
+BO_ 524 EVIS_C_SUP_RPDO4: 6 SUP_CCS
+ SG_ SUP_MaxDcDischargePower : 32|16@1+ (1,0) [0|65535] "W" EVIS_C
+ SG_ SUP_MaxDcDischargeVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V" EVIS_C
+ SG_ SUP_MaxDcDischargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A" EVIS_C
+
+BO_ 525 EVIS_D_SUP_RPDO4: 6 SUP_CCS
+ SG_ SUP_MaxDcDischargePower : 32|16@1+ (1,0) [0|65535] "W" EVIS_D
+ SG_ SUP_MaxDcDischargeVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V" EVIS_D
+ SG_ SUP_MaxDcDischargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A" EVIS_D
+
+BO_ 778 EVIS_A_SUP_RPDO5: 4 SUP_CCS
+ SG_ SUP_MaxAcDischargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A" EVIS_A
+ SG_ SUP_ChargeSettingWord : 0|16@1+ (1,0) [0|65535] "" EVIS_A
+
+BO_ 779 EVIS_B_SUP_RPDO5: 4 SUP_CCS
+ SG_ SUP_MaxAcDischargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A" EVIS_B
+ SG_ SUP_ChargeSettingWord : 0|16@1+ (1,0) [0|65535] "" EVIS_B
+
+BO_ 780 EVIS_C_SUP_RPDO5: 4 SUP_CCS
+ SG_ SUP_MaxAcDischargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A" EVIS_C
+ SG_ SUP_ChargeSettingWord : 0|16@1+ (1,0) [0|65535] "" EVIS_C
+
+BO_ 781 EVIS_D_SUP_RPDO5: 4 SUP_CCS
+ SG_ SUP_MaxAcDischargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A" EVIS_D
+ SG_ SUP_ChargeSettingWord : 0|16@1+ (1,0) [0|65535] "" EVIS_D
+
+BO_ 1040 EVIS_A_SUP_RPDO1: 8 SUP_CHA
+ SG_ SUP_RequestCode : 0|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ PowerUnitsAllocationTarget__0007 : 8|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ PowerUnitsAllocationCurrent_0007 : 16|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ SUP_ErrorCode : 24|8@1+ (1,0) [0|255] ""  EVIS_A
+ SG_ SUP_MaxDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  EVIS_A
+
+BO_ 1056 EVIS_B_SUP_RPDO1: 8 SUP_CHA
+ SG_ SUP_RequestCode : 0|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ PowerUnitsAllocationTarget__0008 : 8|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ PowerUnitsAllocationCurrent_0008 : 16|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ SUP_ErrorCode : 24|8@1+ (1,0) [0|255] ""  EVIS_B
+ SG_ SUP_MaxDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  EVIS_B
+
+BO_ 1048 EVIS_C_SUP_RPDO1: 8 SUP_CHA
+ SG_ SUP_RequestCode : 0|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ PowerUnitsAllocationTarget__0009 : 8|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ PowerUnitsAllocationCurrent_0009 : 16|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ SUP_ErrorCode : 24|8@1+ (1,0) [0|255] ""  EVIS_C
+ SG_ SUP_MaxDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  EVIS_C
+
+BO_ 1064 EVIS_D_SUP_RPDO1: 8 SUP_CHA
+ SG_ SUP_RequestCode : 0|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ PowerUnitsAllocationTarget__0010 : 8|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ PowerUnitsAllocationCurrent_0010 : 16|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ SUP_ErrorCode : 24|8@1+ (1,0) [0|255] ""  EVIS_D
+ SG_ SUP_MaxDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  EVIS_D
+
+BO_ 1296 EVIS_A_SUP_RPDO2: 7 SUP_CHA
+ SG_ SUP_MaxDcChargeVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_A
+ SG_ SUP_MaxDcChargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A
+ SG_ SUP_MaxAcChargeCurrent : 32|16@1+ (0.01,0) [0|655.35] "A"  EVIS_A
+ SG_ SUP_External_IMD_Insulation_0003 : 48|8@1+ (1,0) [0|255] ""  EVIS_A
+
+BO_ 1312 EVIS_B_SUP_RPDO2: 7 SUP_CHA
+ SG_ SUP_MaxDcChargeVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_B
+ SG_ SUP_MaxDcChargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_B
+ SG_ SUP_MaxAcChargeCurrent : 32|16@1+ (0.01,0) [0|655.35] "A"  EVIS_B
+ SG_ SUP_External_IMD_Insulation_0004 : 48|8@1+ (1,0) [0|255] ""  EVIS_B
+
+BO_ 1304 EVIS_C_SUP_RPDO2: 7 SUP_CHA
+ SG_ SUP_MaxDcChargeVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_C
+ SG_ SUP_MaxDcChargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_C
+ SG_ SUP_MaxAcChargeCurrent : 32|16@1+ (0.01,0) [0|655.35] "A"  EVIS_C
+ SG_ SUP_External_IMD_Insulation_0005 : 48|8@1+ (1,0) [0|255] ""  EVIS_C
+
+BO_ 1320 EVIS_D_SUP_RPDO2: 7 SUP_CHA
+ SG_ SUP_MaxDcChargeVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  EVIS_D
+ SG_ SUP_MaxDcChargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  EVIS_D
+ SG_ SUP_MaxAcChargeCurrent : 32|16@1+ (0.01,0) [0|655.35] "A"  EVIS_D
+ SG_ SUP_External_IMD_Insulation_0006 : 48|8@1+ (1,0) [0|255] ""  EVIS_D
+
+BO_ 789 EVIS_A_SUP_RPDO3: 8 SUP_CHA
+ SG_ PowerUnitsAllocationTarget__0011 : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_A
+ SG_ PowerUnitsAllocationCurrent_0011 : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_A
+
+BO_ 805 EVIS_B_SUP_RPDO3: 8 SUP_CHA
+ SG_ PowerUnitsAllocationTarget__0012 : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_B
+ SG_ PowerUnitsAllocationCurrent_0012 : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_B
+
+BO_ 797 EVIS_C_SUP_RPDO3: 8 SUP_CHA
+ SG_ PowerUnitsAllocationTarget__0013 : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_C
+ SG_ PowerUnitsAllocationCurrent_0013 : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_C
+
+BO_ 813 EVIS_D_SUP_RPDO3: 8 SUP_CHA
+ SG_ PowerUnitsAllocationTarget__0014 : 0|32@1+ (1,0) [0|4294967295] ""  EVIS_D
+ SG_ PowerUnitsAllocationCurrent_0014 : 32|32@1+ (1,0) [0|4294967295] ""  EVIS_D
+
+BO_ 1034 EVIS_A_SUP_RPDO4: 6 SUP_CHA
+ SG_ SUP_MaxDcDischargePower : 32|16@1+ (1,0) [0|65535] "W" EVIS_A
+ SG_ SUP_MaxDcDischargeVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V" EVIS_A
+ SG_ SUP_MaxDcDischargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A" EVIS_A
+
+BO_ 1035 EVIS_B_SUP_RPDO4: 6 SUP_CHA
+ SG_ SUP_MaxDcDischargePower : 32|16@1+ (1,0) [0|65535] "W" EVIS_B
+ SG_ SUP_MaxDcDischargeVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V" EVIS_B
+ SG_ SUP_MaxDcDischargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A" EVIS_B
+
+BO_ 1036 EVIS_C_SUP_RPDO4: 6 SUP_CHA
+ SG_ SUP_MaxDcDischargePower : 32|16@1+ (1,0) [0|65535] "W" EVIS_C
+ SG_ SUP_MaxDcDischargeVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V" EVIS_C
+ SG_ SUP_MaxDcDischargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A" EVIS_C
+
+BO_ 1037 EVIS_D_SUP_RPDO4: 6 SUP_CHA
+ SG_ SUP_MaxDcDischargePower : 32|16@1+ (1,0) [0|65535] "W" EVIS_D
+ SG_ SUP_MaxDcDischargeVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V" EVIS_D
+ SG_ SUP_MaxDcDischargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A" EVIS_D
+
+BO_ 1290 EVIS_A_SUP_RPDO5: 4 SUP_CHA
+ SG_ SUP_MaxAcDischargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A" EVIS_A
+ SG_ SUP_ChargeSettingWord : 0|16@1+ (1,0) [0|65535] "" EVIS_A
+
+BO_ 1291 EVIS_B_SUP_RPDO5: 4 SUP_CHA
+ SG_ SUP_MaxAcDischargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A" EVIS_B
+ SG_ SUP_ChargeSettingWord : 0|16@1+ (1,0) [0|65535] "" EVIS_B
+
+BO_ 1292 EVIS_C_SUP_RPDO5: 4 SUP_CHA
+ SG_ SUP_MaxAcDischargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A" EVIS_C
+ SG_ SUP_ChargeSettingWord : 0|16@1+ (1,0) [0|65535] "" EVIS_C
+
+BO_ 1293 EVIS_D_SUP_RPDO5: 4 SUP_CHA
+ SG_ SUP_MaxAcDischargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A" EVIS_D
+ SG_ SUP_ChargeSettingWord : 0|16@1+ (1,0) [0|65535] "" EVIS_D
+
+BO_ 529 EVIS_PM_CCS_A_TPDO1: 3 EVIS_A
+ SG_ PilotStatusCode : 0|8@1+ (1,0) [0|255] ""  PM_CCS_A
+ SG_ PwmDutyStatus : 8|8@1+ (1,0) [0|255] ""  PM_CCS_A
+ SG_ FromEV : 16|8@1+ (1,0) [0|255] ""  PM_CCS_A
+
+BO_ 545 EVIS_PM_CCS_B_TPDO1: 3 EVIS_B
+ SG_ PilotStatusCode : 0|8@1+ (1,0) [0|255] ""  PM_CCS_B
+ SG_ PwmDutyStatus : 8|8@1+ (1,0) [0|255] ""  PM_CCS_B
+ SG_ FromEV : 16|8@1+ (1,0) [0|255] ""  PM_CCS_B
+
+BO_ 537 EVIS_PM_CCS_C_TPDO1: 3 EVIS_C
+ SG_ PilotStatusCode : 0|8@1+ (1,0) [0|255] ""  PM_CCS_C
+ SG_ PwmDutyStatus : 8|8@1+ (1,0) [0|255] ""  PM_CCS_C
+ SG_ FromEV : 16|8@1+ (1,0) [0|255] ""  PM_CCS_C
+
+BO_ 553 EVIS_PM_CCS_D_TPDO1: 3 EVIS_D
+ SG_ PilotStatusCode : 0|8@1+ (1,0) [0|255] ""  PM_CCS_D
+ SG_ PwmDutyStatus : 8|8@1+ (1,0) [0|255] ""  PM_CCS_D
+ SG_ FromEV : 16|8@1+ (1,0) [0|255] ""  PM_CCS_D
+
+BO_ 785 EVIS_PM_CCS_A_TPDO2: 7 EVIS_A
+ SG_ CP_StatusCode : 0|8@1+ (1,0) [0|255] ""  PM_CCS_A
+ SG_ EVSE_MaxPeakCurrentRipple_CCS : 8|16@1+ (0.01,0) [0|655.35] "A"  PM_CCS_A
+ SG_ EVSE_MaxDcChargePower : 24|32@1+ (1,0) [0|4294967295] "W"  PM_CCS_A
+
+BO_ 801 EVIS_PM_CCS_B_TPDO2: 7 EVIS_B
+ SG_ CP_StatusCode : 0|8@1+ (1,0) [0|255] ""  PM_CCS_B
+ SG_ EVSE_MaxPeakCurrentRipple_CCS : 8|16@1+ (0.01,0) [0|655.35] "A"  PM_CCS_B
+ SG_ EVSE_MaxDcChargePower : 24|32@1+ (1,0) [0|4294967295] "W"  PM_CCS_B
+
+BO_ 793 EVIS_PM_CCS_C_TPDO2: 7 EVIS_C
+ SG_ CP_StatusCode : 0|8@1+ (1,0) [0|255] ""  PM_CCS_C
+ SG_ EVSE_MaxPeakCurrentRipple_CCS : 8|16@1+ (0.01,0) [0|655.35] "A"  PM_CCS_C
+ SG_ EVSE_MaxDcChargePower : 24|32@1+ (1,0) [0|4294967295] "W"  PM_CCS_C
+
+BO_ 809 EVIS_PM_CCS_D_TPDO2: 7 EVIS_D
+ SG_ CP_StatusCode : 0|8@1+ (1,0) [0|255] ""  PM_CCS_D
+ SG_ EVSE_MaxPeakCurrentRipple_CCS : 8|16@1+ (0.01,0) [0|655.35] "A"  PM_CCS_D
+ SG_ EVSE_MaxDcChargePower : 24|32@1+ (1,0) [0|4294967295] "W"  PM_CCS_D
+
+BO_ 1041 EVIS_PM_CCS_A_TPDO3: 8 EVIS_A
+ SG_ EVSE_MinDcChargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A"  PM_CCS_A
+ SG_ EVSE_MaxDcChargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  PM_CCS_A
+ SG_ EVSE_MinDcChargeVoltage : 32|16@1+ (0.1,0) [0|6553.5] "V"  PM_CCS_A
+ SG_ EVSE_MaxDcChargeVoltage : 48|16@1+ (0.1,0) [0|6553.5] "V"  PM_CCS_A
+
+BO_ 1057 EVIS_PM_CCS_B_TPDO3: 8 EVIS_B
+ SG_ EVSE_MinDcChargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A"  PM_CCS_B
+ SG_ EVSE_MaxDcChargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  PM_CCS_B
+ SG_ EVSE_MinDcChargeVoltage : 32|16@1+ (0.1,0) [0|6553.5] "V"  PM_CCS_B
+ SG_ EVSE_MaxDcChargeVoltage : 48|16@1+ (0.1,0) [0|6553.5] "V"  PM_CCS_B
+
+BO_ 1049 EVIS_PM_CCS_C_TPDO3: 8 EVIS_C
+ SG_ EVSE_MinDcChargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A"  PM_CCS_C
+ SG_ EVSE_MaxDcChargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  PM_CCS_C
+ SG_ EVSE_MinDcChargeVoltage : 32|16@1+ (0.1,0) [0|6553.5] "V"  PM_CCS_C
+ SG_ EVSE_MaxDcChargeVoltage : 48|16@1+ (0.1,0) [0|6553.5] "V"  PM_CCS_C
+
+BO_ 1065 EVIS_PM_CCS_D_TPDO3: 8 EVIS_D
+ SG_ EVSE_MinDcChargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A"  PM_CCS_D
+ SG_ EVSE_MaxDcChargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  PM_CCS_D
+ SG_ EVSE_MinDcChargeVoltage : 32|16@1+ (0.1,0) [0|6553.5] "V"  PM_CCS_D
+ SG_ EVSE_MaxDcChargeVoltage : 48|16@1+ (0.1,0) [0|6553.5] "V"  PM_CCS_D
+
+BO_ 1297 EVIS_PM_CCS_A_TPDO4: 7 EVIS_A
+ SG_ EVSE_MeasDcCurrent_legacy : 0|16@1+ (0.01,0) [0|655.35] "A"  PM_CCS_A
+ SG_ EVSE_MeasDcVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  PM_CCS_A
+ SG_ EVSE_InsulationState : 32|8@1+ (1,0) [0|255] ""  PM_CCS_A
+ SG_ Temperature1 : 40|8@1- (1,0) [-128|127] ""  PM_CCS_A
+ SG_ Temperature2 : 48|8@1- (1,0) [-128|127] ""  PM_CCS_A
+
+BO_ 1313 EVIS_PM_CCS_B_TPDO4: 7 EVIS_B
+ SG_ EVSE_MeasDcCurrent_legacy : 0|16@1+ (0.01,0) [0|655.35] "A"  PM_CCS_B
+ SG_ EVSE_MeasDcVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  PM_CCS_B
+ SG_ EVSE_InsulationState : 32|8@1+ (1,0) [0|255] ""  PM_CCS_B
+ SG_ Temperature1 : 40|8@1- (1,0) [-128|127] ""  PM_CCS_B
+ SG_ Temperature2 : 48|8@1- (1,0) [-128|127] ""  PM_CCS_B
+
+BO_ 1305 EVIS_PM_CCS_C_TPDO4: 7 EVIS_C
+ SG_ EVSE_MeasDcCurrent_legacy : 0|16@1+ (0.01,0) [0|655.35] "A"  PM_CCS_C
+ SG_ EVSE_MeasDcVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  PM_CCS_C
+ SG_ EVSE_InsulationState : 32|8@1+ (1,0) [0|255] ""  PM_CCS_C
+ SG_ Temperature1 : 40|8@1- (1,0) [-128|127] ""  PM_CCS_C
+ SG_ Temperature2 : 48|8@1- (1,0) [-128|127] ""  PM_CCS_C
+
+BO_ 1321 EVIS_PM_CCS_D_TPDO4: 7 EVIS_D
+ SG_ EVSE_MeasDcCurrent_legacy : 0|16@1+ (0.01,0) [0|655.35] "A"  PM_CCS_D
+ SG_ EVSE_MeasDcVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  PM_CCS_D
+ SG_ EVSE_InsulationState : 32|8@1+ (1,0) [0|255] ""  PM_CCS_D
+ SG_ Temperature1 : 40|8@1- (1,0) [-128|127] ""  PM_CCS_D
+ SG_ Temperature2 : 48|8@1- (1,0) [-128|127] ""  PM_CCS_D
+
+BO_ 534 EVIS_PM_CCS_A_TPDO5: 8 EVIS_A
+ SG_ EVSE_MaxDcDischargeVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  PM_CCS_A
+ SG_ EVSE_MinDcDischargeVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  PM_CCS_A
+ SG_ EVSE_MaxDcDischargeCurrent : 32|16@1+ (0.01,0) [0|655.35] "A"  PM_CCS_A
+ SG_ EVSE_MinDcDischargeCurrent : 48|16@1+ (0.01,0) [0|655.35] "A"  PM_CCS_A
+
+BO_ 550 EVIS_PM_CCS_B_TPDO5: 8 EVIS_B
+ SG_ EVSE_MaxDcDischargeVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  PM_CCS_B
+ SG_ EVSE_MinDcDischargeVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  PM_CCS_B
+ SG_ EVSE_MaxDcDischargeCurrent : 32|16@1+ (0.01,0) [0|655.35] "A"  PM_CCS_B
+ SG_ EVSE_MinDcDischargeCurrent : 48|16@1+ (0.01,0) [0|655.35] "A"  PM_CCS_B
+
+BO_ 542 EVIS_PM_CCS_C_TPDO5: 8 EVIS_C
+ SG_ EVSE_MaxDcDischargeVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  PM_CCS_C
+ SG_ EVSE_MinDcDischargeVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  PM_CCS_C
+ SG_ EVSE_MaxDcDischargeCurrent : 32|16@1+ (0.01,0) [0|655.35] "A"  PM_CCS_C
+ SG_ EVSE_MinDcDischargeCurrent : 48|16@1+ (0.01,0) [0|655.35] "A"  PM_CCS_C
+
+BO_ 558 EVIS_PM_CCS_D_TPDO5: 8 EVIS_D
+ SG_ EVSE_MaxDcDischargeVoltage : 0|16@1+ (0.1,0) [0|6553.5] "V"  PM_CCS_D
+ SG_ EVSE_MinDcDischargeVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  PM_CCS_D
+ SG_ EVSE_MaxDcDischargeCurrent : 32|16@1+ (0.01,0) [0|655.35] "A"  PM_CCS_D
+ SG_ EVSE_MinDcDischargeCurrent : 48|16@1+ (0.01,0) [0|655.35] "A"  PM_CCS_D
+
+BO_ 790 EVIS_PM_CCS_A_TPDO6: 8 EVIS_A
+ SG_ EVSE_MaxDcDischargePower : 0|32@1+ (1,0) [0|4294967295] "W"  PM_CCS_A
+ SG_ EVSE_MinDcDischargePower : 32|32@1+ (1,0) [0|4294967295] "W"  PM_CCS_A
+
+BO_ 806 EVIS_PM_CCS_B_TPDO6: 8 EVIS_B
+ SG_ EVSE_MaxDcDischargePower : 0|32@1+ (1,0) [0|4294967295] "W"  PM_CCS_B
+ SG_ EVSE_MinDcDischargePower : 32|32@1+ (1,0) [0|4294967295] "W"  PM_CCS_B
+
+BO_ 798 EVIS_PM_CCS_C_TPDO6: 8 EVIS_C
+ SG_ EVSE_MaxDcDischargePower : 0|32@1+ (1,0) [0|4294967295] "W"  PM_CCS_C
+ SG_ EVSE_MinDcDischargePower : 32|32@1+ (1,0) [0|4294967295] "W"  PM_CCS_C
+
+BO_ 814 EVIS_PM_CCS_D_TPDO6: 8 EVIS_D
+ SG_ EVSE_MaxDcDischargePower : 0|32@1+ (1,0) [0|4294967295] "W"  PM_CCS_D
+ SG_ EVSE_MinDcDischargePower : 32|32@1+ (1,0) [0|4294967295] "W"  PM_CCS_D
+
+BO_ 1046 EVIS_PM_CCS_A_TPDO7: 8 EVIS_A
+ SG_ EVSE_MeasDcCurrent : 0|32@1- (0.01,0) [-21474836.48|21474836.47] "A"  PM_CCS_A
+ SG_ EVSE_MinDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  PM_CCS_A
+
+BO_ 1062 EVIS_PM_CCS_B_TPDO7: 8 EVIS_B
+ SG_ EVSE_MeasDcCurrent : 0|32@1- (0.01,0) [-21474836.48|21474836.47] "A"  PM_CCS_B
+ SG_ EVSE_MinDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  PM_CCS_B
+
+BO_ 1054 EVIS_PM_CCS_C_TPDO7: 8 EVIS_C
+ SG_ EVSE_MeasDcCurrent : 0|32@1- (0.01,0) [-21474836.48|21474836.47] "A"  PM_CCS_C
+ SG_ EVSE_MinDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  PM_CCS_C
+
+BO_ 1070 EVIS_PM_CCS_D_TPDO7: 8 EVIS_D
+ SG_ EVSE_MeasDcCurrent : 0|32@1- (0.01,0) [-21474836.48|21474836.47] "A"  PM_CCS_D
+ SG_ EVSE_MinDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  PM_CCS_D
+
+BO_ 531 EVIS_PM_CHA_A_TPDO1: 8 EVIS_A
+ SG_ EVSE_MeasDcCurrent : 0|32@1- (0.01,0) [-21474836.48|21474836.47] "A"  PM_CHA_A
+ SG_ EVSE_MinDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  PM_CHA_A
+
+BO_ 547 EVIS_PM_CHA_B_TPDO1: 8 EVIS_B
+ SG_ EVSE_MeasDcCurrent : 0|32@1- (0.01,0) [-21474836.48|21474836.47] "A"  PM_CHA_B
+ SG_ EVSE_MinDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  PM_CHA_B
+
+BO_ 539 EVIS_PM_CHA_C_TPDO1: 8 EVIS_C
+ SG_ EVSE_MeasDcCurrent : 0|32@1- (0.01,0) [-21474836.48|21474836.47] "A"  PM_CHA_C
+ SG_ EVSE_MinDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  PM_CHA_C
+
+BO_ 555 EVIS_PM_CHA_D_TPDO1: 8 EVIS_D
+ SG_ EVSE_MeasDcCurrent : 0|32@1- (0.01,0) [-21474836.48|21474836.47] "A"  PM_CHA_D
+ SG_ EVSE_MinDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  PM_CHA_D
+
+BO_ 787 EVIS_PM_CHA_A_TPDO2: 8 EVIS_A
+ SG_ CP_StatusCode : 0|8@1+ (1,0) [0|255] ""  PM_CHA_A
+ SG_ EVSE_MaxPeakCurrentRipple_CCS : 8|16@1+ (0.01,0) [0|655.35] "A"  PM_CHA_A
+ SG_ EVSE_MaxDcChargePower : 24|32@1+ (1,0) [0|4294967295] "W"  PM_CHA_A
+
+BO_ 803 EVIS_PM_CHA_B_TPDO2: 8 EVIS_B
+ SG_ CP_StatusCode : 0|8@1+ (1,0) [0|255] ""  PM_CHA_B
+ SG_ EVSE_MaxPeakCurrentRipple_CCS : 8|16@1+ (0.01,0) [0|655.35] "A"  PM_CHA_B
+ SG_ EVSE_MaxDcChargePower : 24|32@1+ (1,0) [0|4294967295] "W"  PM_CHA_B
+
+BO_ 795 EVIS_PM_CHA_C_TPDO2: 8 EVIS_C
+ SG_ CP_StatusCode : 0|8@1+ (1,0) [0|255] ""  PM_CHA_C
+ SG_ EVSE_MaxPeakCurrentRipple_CCS : 8|16@1+ (0.01,0) [0|655.35] "A"  PM_CHA_C
+ SG_ EVSE_MaxDcChargePower : 24|32@1+ (1,0) [0|4294967295] "W"  PM_CHA_C
+
+BO_ 811 EVIS_PM_CHA_D_TPDO2: 8 EVIS_D
+ SG_ CP_StatusCode : 0|8@1+ (1,0) [0|255] ""  PM_CHA_D
+ SG_ EVSE_MaxPeakCurrentRipple_CCS : 8|16@1+ (0.01,0) [0|655.35] "A"  PM_CHA_D
+ SG_ EVSE_MaxDcChargePower : 24|32@1+ (1,0) [0|4294967295] "W"  PM_CHA_D
+
+BO_ 1043 EVIS_PM_CHA_A_TPDO3: 8 EVIS_A
+ SG_ EVSE_MinDcChargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A"  PM_CHA_A
+ SG_ EVSE_MaxDcChargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  PM_CHA_A
+ SG_ EVSE_MinDcChargeVoltage : 32|16@1+ (0.1,0) [0|6553.5] "V"  PM_CHA_A
+ SG_ EVSE_MaxDcChargeVoltage : 48|16@1+ (0.1,0) [0|6553.5] "V"  PM_CHA_A
+
+BO_ 1059 EVIS_PM_CHA_B_TPDO3: 8 EVIS_B
+ SG_ EVSE_MinDcChargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A"  PM_CHA_B
+ SG_ EVSE_MaxDcChargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  PM_CHA_B
+ SG_ EVSE_MinDcChargeVoltage : 32|16@1+ (0.1,0) [0|6553.5] "V"  PM_CHA_B
+ SG_ EVSE_MaxDcChargeVoltage : 48|16@1+ (0.1,0) [0|6553.5] "V"  PM_CHA_B
+
+BO_ 1051 EVIS_PM_CHA_C_TPDO3: 8 EVIS_C
+ SG_ EVSE_MinDcChargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A"  PM_CHA_C
+ SG_ EVSE_MaxDcChargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  PM_CHA_C
+ SG_ EVSE_MinDcChargeVoltage : 32|16@1+ (0.1,0) [0|6553.5] "V"  PM_CHA_C
+ SG_ EVSE_MaxDcChargeVoltage : 48|16@1+ (0.1,0) [0|6553.5] "V"  PM_CHA_C
+
+BO_ 1067 EVIS_PM_CHA_D_TPDO3: 8 EVIS_D
+ SG_ EVSE_MinDcChargeCurrent : 0|16@1+ (0.01,0) [0|655.35] "A"  PM_CHA_D
+ SG_ EVSE_MaxDcChargeCurrent : 16|16@1+ (0.01,0) [0|655.35] "A"  PM_CHA_D
+ SG_ EVSE_MinDcChargeVoltage : 32|16@1+ (0.1,0) [0|6553.5] "V"  PM_CHA_D
+ SG_ EVSE_MaxDcChargeVoltage : 48|16@1+ (0.1,0) [0|6553.5] "V"  PM_CHA_D
+
+BO_ 1299 EVIS_PM_CHA_A_TPDO4: 8 EVIS_A
+ SG_ EVSE_MeasDcCurrent_legacy : 0|16@1+ (0.01,0) [0|655.35] "A"  PM_CHA_A
+ SG_ EVSE_MeasDcVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  PM_CHA_A
+ SG_ EVSE_InsulationState : 32|8@1+ (1,0) [0|255] ""  PM_CHA_A
+ SG_ Temperature1 : 40|8@1- (1,0) [-128|127] ""  PM_CHA_A
+ SG_ Temperature2 : 48|8@1- (1,0) [-128|127] ""  PM_CHA_A
+
+BO_ 1315 EVIS_PM_CHA_B_TPDO4: 8 EVIS_B
+ SG_ EVSE_MeasDcCurrent_legacy : 0|16@1+ (0.01,0) [0|655.35] "A"  PM_CHA_B
+ SG_ EVSE_MeasDcVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  PM_CHA_B
+ SG_ EVSE_InsulationState : 32|8@1+ (1,0) [0|255] ""  PM_CHA_B
+ SG_ Temperature1 : 40|8@1- (1,0) [-128|127] ""  PM_CHA_B
+ SG_ Temperature2 : 48|8@1- (1,0) [-128|127] ""  PM_CHA_B
+
+BO_ 1307 EVIS_PM_CHA_C_TPDO4: 8 EVIS_C
+ SG_ EVSE_MeasDcCurrent_legacy : 0|16@1+ (0.01,0) [0|655.35] "A"  PM_CHA_C
+ SG_ EVSE_MeasDcVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  PM_CHA_C
+ SG_ EVSE_InsulationState : 32|8@1+ (1,0) [0|255] ""  PM_CHA_C
+ SG_ Temperature1 : 40|8@1- (1,0) [-128|127] ""  PM_CHA_C
+ SG_ Temperature2 : 48|8@1- (1,0) [-128|127] ""  PM_CHA_C
+
+BO_ 1323 EVIS_PM_CHA_D_TPDO4: 8 EVIS_D
+ SG_ EVSE_MeasDcCurrent_legacy : 0|16@1+ (0.01,0) [0|655.35] "A"  PM_CHA_D
+ SG_ EVSE_MeasDcVoltage : 16|16@1+ (0.1,0) [0|6553.5] "V"  PM_CHA_D
+ SG_ EVSE_InsulationState : 32|8@1+ (1,0) [0|255] ""  PM_CHA_D
+ SG_ Temperature1 : 40|8@1- (1,0) [-128|127] ""  PM_CHA_D
+ SG_ Temperature2 : 48|8@1- (1,0) [-128|127] ""  PM_CHA_D
+
+BO_ 535 EVIS_PM_CHA_A_TPDO5: 8 EVIS_A
+ SG_ EVSE_MeasDcCurrent : 0|32@1- (0.01,0) [-21474836.48|21474836.47] "A"  PM_CHA_A
+ SG_ EVSE_MinDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  PM_CHA_A
+
+BO_ 551 EVIS_PM_CHA_B_TPDO5: 8 EVIS_B
+ SG_ EVSE_MeasDcCurrent : 0|32@1- (0.01,0) [-21474836.48|21474836.47] "A"  PM_CHA_B
+ SG_ EVSE_MinDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  PM_CHA_B
+
+BO_ 543 EVIS_PM_CHA_C_TPDO5: 8 EVIS_C
+ SG_ EVSE_MeasDcCurrent : 0|32@1- (0.01,0) [-21474836.48|21474836.47] "A"  PM_CHA_C
+ SG_ EVSE_MinDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  PM_CHA_C
+
+BO_ 559 EVIS_PM_CHA_D_TPDO5: 8 EVIS_D
+ SG_ EVSE_MeasDcCurrent : 0|32@1- (0.01,0) [-21474836.48|21474836.47] "A"  PM_CHA_D
+ SG_ EVSE_MinDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  PM_CHA_D
+
+BO_ 791 EVIS_PM_CHA_A_TPDO6: 8 EVIS_A
+ SG_ EVSE_MeasDcCurrent : 0|32@1- (0.01,0) [-21474836.48|21474836.47] "A"  PM_CHA_A
+ SG_ EVSE_MinDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  PM_CHA_A
+
+BO_ 807 EVIS_PM_CHA_B_TPDO6: 8 EVIS_B
+ SG_ EVSE_MeasDcCurrent : 0|32@1- (0.01,0) [-21474836.48|21474836.47] "A"  PM_CHA_B
+ SG_ EVSE_MinDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  PM_CHA_B
+
+BO_ 799 EVIS_PM_CHA_C_TPDO6: 8 EVIS_C
+ SG_ EVSE_MeasDcCurrent : 0|32@1- (0.01,0) [-21474836.48|21474836.47] "A"  PM_CHA_C
+ SG_ EVSE_MinDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  PM_CHA_C
+
+BO_ 815 EVIS_PM_CHA_D_TPDO6: 8 EVIS_D
+ SG_ EVSE_MeasDcCurrent : 0|32@1- (0.01,0) [-21474836.48|21474836.47] "A"  PM_CHA_D
+ SG_ EVSE_MinDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  PM_CHA_D
+
+BO_ 1047 EVIS_PM_CHA_A_TPDO7: 8 EVIS_A
+ SG_ EVSE_MeasDcCurrent : 0|32@1- (0.01,0) [-21474836.48|21474836.47] "A"  PM_CHA_A
+ SG_ EVSE_MinDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  PM_CHA_A
+
+BO_ 1063 EVIS_PM_CHA_B_TPDO7: 8 EVIS_B
+ SG_ EVSE_MeasDcCurrent : 0|32@1- (0.01,0) [-21474836.48|21474836.47] "A"  PM_CHA_B
+ SG_ EVSE_MinDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  PM_CHA_B
+
+BO_ 1055 EVIS_PM_CHA_C_TPDO7: 8 EVIS_C
+ SG_ EVSE_MeasDcCurrent : 0|32@1- (0.01,0) [-21474836.48|21474836.47] "A"  PM_CHA_C
+ SG_ EVSE_MinDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  PM_CHA_C
+
+BO_ 1071 EVIS_PM_CHA_D_TPDO7: 8 EVIS_D
+ SG_ EVSE_MeasDcCurrent : 0|32@1- (0.01,0) [-21474836.48|21474836.47] "A"  PM_CHA_D
+ SG_ EVSE_MinDcChargePower : 32|32@1+ (1,0) [0|4294967295] "W"  PM_CHA_D
+
+BO_ 592 EVIS_MPU_ID80_TPDO1: 7 EVIS_A
+ SG_ RequestCode : 0|8@1+ (1,0) [0|255] ""  MPU_ID_80
+ SG_ OutputDcCurrent : 8|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_80
+ SG_ OutputDcVoltage : 24|16@1+ (0.1,0) [0|6553.5] "V"  MPU_ID_80
+ SG_ InputGridCurrentMax : 40|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_80
+
+BO_ 593 EVIS_MPU_ID81_TPDO1: 7 EVIS_A
+ SG_ RequestCode : 0|8@1+ (1,0) [0|255] ""  MPU_ID_81
+ SG_ OutputDcCurrent : 8|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_81
+ SG_ OutputDcVoltage : 24|16@1+ (0.1,0) [0|6553.5] "V"  MPU_ID_81
+ SG_ InputGridCurrentMax : 40|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_81
+
+BO_ 594 EVIS_MPU_ID82_TPDO1: 7 EVIS_A
+ SG_ RequestCode : 0|8@1+ (1,0) [0|255] ""  MPU_ID_82
+ SG_ OutputDcCurrent : 8|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_82
+ SG_ OutputDcVoltage : 24|16@1+ (0.1,0) [0|6553.5] "V"  MPU_ID_82
+ SG_ InputGridCurrentMax : 40|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_82
+
+BO_ 595 EVIS_MPU_ID83_TPDO1: 7 EVIS_A
+ SG_ RequestCode : 0|8@1+ (1,0) [0|255] ""  MPU_ID_83
+ SG_ OutputDcCurrent : 8|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_83
+ SG_ OutputDcVoltage : 24|16@1+ (0.1,0) [0|6553.5] "V"  MPU_ID_83
+ SG_ InputGridCurrentMax : 40|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_83
+
+BO_ 596 EVIS_MPU_ID84_TPDO1: 7 EVIS_A
+ SG_ RequestCode : 0|8@1+ (1,0) [0|255] ""  MPU_ID_84
+ SG_ OutputDcCurrent : 8|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_84
+ SG_ OutputDcVoltage : 24|16@1+ (0.1,0) [0|6553.5] "V"  MPU_ID_84
+ SG_ InputGridCurrentMax : 40|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_84
+
+BO_ 597 EVIS_MPU_ID85_TPDO1: 7 EVIS_A
+ SG_ RequestCode : 0|8@1+ (1,0) [0|255] ""  MPU_ID_85
+ SG_ OutputDcCurrent : 8|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_85
+ SG_ OutputDcVoltage : 24|16@1+ (0.1,0) [0|6553.5] "V"  MPU_ID_85
+ SG_ InputGridCurrentMax : 40|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_85
+
+BO_ 598 EVIS_MPU_ID86_TPDO1: 7 EVIS_A
+ SG_ RequestCode : 0|8@1+ (1,0) [0|255] ""  MPU_ID_86
+ SG_ OutputDcCurrent : 8|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_86
+ SG_ OutputDcVoltage : 24|16@1+ (0.1,0) [0|6553.5] "V"  MPU_ID_86
+ SG_ InputGridCurrentMax : 40|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_86
+
+BO_ 599 EVIS_MPU_ID87_TPDO1: 7 EVIS_A
+ SG_ RequestCode : 0|8@1+ (1,0) [0|255] ""  MPU_ID_87
+ SG_ OutputDcCurrent : 8|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_87
+ SG_ OutputDcVoltage : 24|16@1+ (0.1,0) [0|6553.5] "V"  MPU_ID_87
+ SG_ InputGridCurrentMax : 40|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_87
+
+BO_ 600 EVIS_MPU_ID88_TPDO1: 7 EVIS_A
+ SG_ RequestCode : 0|8@1+ (1,0) [0|255] ""  MPU_ID_88
+ SG_ OutputDcCurrent : 8|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_88
+ SG_ OutputDcVoltage : 24|16@1+ (0.1,0) [0|6553.5] "V"  MPU_ID_88
+ SG_ InputGridCurrentMax : 40|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_88
+
+BO_ 601 EVIS_MPU_ID89_TPDO1: 7 EVIS_A
+ SG_ RequestCode : 0|8@1+ (1,0) [0|255] ""  MPU_ID_89
+ SG_ OutputDcCurrent : 8|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_89
+ SG_ OutputDcVoltage : 24|16@1+ (0.1,0) [0|6553.5] "V"  MPU_ID_89
+ SG_ InputGridCurrentMax : 40|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_89
+
+BO_ 602 EVIS_MPU_ID90_TPDO1: 7 EVIS_A
+ SG_ RequestCode : 0|8@1+ (1,0) [0|255] ""  MPU_ID_90
+ SG_ OutputDcCurrent : 8|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_90
+ SG_ OutputDcVoltage : 24|16@1+ (0.1,0) [0|6553.5] "V"  MPU_ID_90
+ SG_ InputGridCurrentMax : 40|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_90
+
+BO_ 603 EVIS_MPU_ID91_TPDO1: 7 EVIS_A
+ SG_ RequestCode : 0|8@1+ (1,0) [0|255] ""  MPU_ID_91
+ SG_ OutputDcCurrent : 8|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_91
+ SG_ OutputDcVoltage : 24|16@1+ (0.1,0) [0|6553.5] "V"  MPU_ID_91
+ SG_ InputGridCurrentMax : 40|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_91
+
+BO_ 604 EVIS_MPU_ID92_TPDO1: 7 EVIS_A
+ SG_ RequestCode : 0|8@1+ (1,0) [0|255] ""  MPU_ID_92
+ SG_ OutputDcCurrent : 8|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_92
+ SG_ OutputDcVoltage : 24|16@1+ (0.1,0) [0|6553.5] "V"  MPU_ID_92
+ SG_ InputGridCurrentMax : 40|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_92
+
+BO_ 605 EVIS_MPU_ID93_TPDO1: 7 EVIS_A
+ SG_ RequestCode : 0|8@1+ (1,0) [0|255] ""  MPU_ID_93
+ SG_ OutputDcCurrent : 8|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_93
+ SG_ OutputDcVoltage : 24|16@1+ (0.1,0) [0|6553.5] "V"  MPU_ID_93
+ SG_ InputGridCurrentMax : 40|16@1+ (0.01,0) [0|655.35] "A"  MPU_ID_93
+
+BO_ 606 EVIS_BMPU_ID94_TPDO1: 8 EVIS_A
+ SG_ pfc_state_request : 0|8@1+ (1,0) [0|255] ""  BMPU_ID_94
+ SG_ pfc_mode_request : 8|8@1+ (1,0) [0|255] ""  BMPU_ID_94
+ SG_ grid_conf_request : 16|8@1+ (1,0) [0|255] ""  BMPU_ID_94
+ SG_ v2l_frequency_setpoint : 24|8@1+ (1,0) [0|255] ""  BMPU_ID_94
+ SG_ v2l_voltage_setpoint : 32|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_94
+ SG_ output_voltage_setpoint : 48|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_94
+
+BO_ 862 EVIS_BMPU_ID94_TPDO2: 8 EVIS_A
+ SG_ i_charge_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_94
+ SG_ i_discharge_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_94
+ SG_ active_power_setpoint : 32|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_94
+ SG_ reactive_power_setpoint : 48|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_94
+
+BO_ 1118 EVIS_BMPU_ID94_TPDO3: 6 EVIS_A
+ SG_ i_L1_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_94
+ SG_ i_L2_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_94
+ SG_ i_L3_limit : 32|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_94
+
+BO_ 607 EVIS_BMPU_ID95_TPDO1: 8 EVIS_A
+ SG_ pfc_state_request : 0|8@1+ (1,0) [0|255] ""  BMPU_ID_95
+ SG_ pfc_mode_request : 8|8@1+ (1,0) [0|255] ""  BMPU_ID_95
+ SG_ grid_conf_request : 16|8@1+ (1,0) [0|255] ""  BMPU_ID_95
+ SG_ v2l_frequency_setpoint : 24|8@1+ (1,0) [0|255] ""  BMPU_ID_95
+ SG_ v2l_voltage_setpoint : 32|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_95
+ SG_ output_voltage_setpoint : 48|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_95
+
+BO_ 863 EVIS_BMPU_ID95_TPDO2: 8 EVIS_A
+ SG_ i_charge_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_95
+ SG_ i_discharge_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_95
+ SG_ active_power_setpoint : 32|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_95
+ SG_ reactive_power_setpoint : 48|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_95
+
+BO_ 1119 EVIS_BMPU_ID95_TPDO3: 6 EVIS_A
+ SG_ i_L1_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_95
+ SG_ i_L2_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_95
+ SG_ i_L3_limit : 32|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_95
+
+BO_ 608 EVIS_BMPU_ID96_TPDO1: 8 EVIS_A
+ SG_ pfc_state_request : 0|8@1+ (1,0) [0|255] ""  BMPU_ID_96
+ SG_ pfc_mode_request : 8|8@1+ (1,0) [0|255] ""  BMPU_ID_96
+ SG_ grid_conf_request : 16|8@1+ (1,0) [0|255] ""  BMPU_ID_96
+ SG_ v2l_frequency_setpoint : 24|8@1+ (1,0) [0|255] ""  BMPU_ID_96
+ SG_ v2l_voltage_setpoint : 32|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_96
+ SG_ output_voltage_setpoint : 48|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_96
+
+BO_ 864 EVIS_BMPU_ID96_TPDO2: 8 EVIS_A
+ SG_ i_charge_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_96
+ SG_ i_discharge_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_96
+ SG_ active_power_setpoint : 32|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_96
+ SG_ reactive_power_setpoint : 48|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_96
+
+BO_ 1120 EVIS_BMPU_ID96_TPDO3: 6 EVIS_A
+ SG_ i_L1_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_96
+ SG_ i_L2_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_96
+ SG_ i_L3_limit : 32|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_96
+
+BO_ 609 EVIS_BMPU_ID97_TPDO1: 8 EVIS_A
+ SG_ pfc_state_request : 0|8@1+ (1,0) [0|255] ""  BMPU_ID_97
+ SG_ pfc_mode_request : 8|8@1+ (1,0) [0|255] ""  BMPU_ID_97
+ SG_ grid_conf_request : 16|8@1+ (1,0) [0|255] ""  BMPU_ID_97
+ SG_ v2l_frequency_setpoint : 24|8@1+ (1,0) [0|255] ""  BMPU_ID_97
+ SG_ v2l_voltage_setpoint : 32|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_97
+ SG_ output_voltage_setpoint : 48|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_97
+
+BO_ 865 EVIS_BMPU_ID97_TPDO2: 8 EVIS_A
+ SG_ i_charge_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_97
+ SG_ i_discharge_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_97
+ SG_ active_power_setpoint : 32|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_97
+ SG_ reactive_power_setpoint : 48|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_97
+
+BO_ 1121 EVIS_BMPU_ID97_TPDO3: 6 EVIS_A
+ SG_ i_L1_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_97
+ SG_ i_L2_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_97
+ SG_ i_L3_limit : 32|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_97
+
+BO_ 610 EVIS_BMPU_ID98_TPDO1: 8 EVIS_A
+ SG_ pfc_state_request : 0|8@1+ (1,0) [0|255] ""  BMPU_ID_98
+ SG_ pfc_mode_request : 8|8@1+ (1,0) [0|255] ""  BMPU_ID_98
+ SG_ grid_conf_request : 16|8@1+ (1,0) [0|255] ""  BMPU_ID_98
+ SG_ v2l_frequency_setpoint : 24|8@1+ (1,0) [0|255] ""  BMPU_ID_98
+ SG_ v2l_voltage_setpoint : 32|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_98
+ SG_ output_voltage_setpoint : 48|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_98
+
+BO_ 866 EVIS_BMPU_ID98_TPDO2: 8 EVIS_A
+ SG_ i_charge_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_98
+ SG_ i_discharge_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_98
+ SG_ active_power_setpoint : 32|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_98
+ SG_ reactive_power_setpoint : 48|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_98
+
+BO_ 1122 EVIS_BMPU_ID98_TPDO3: 6 EVIS_A
+ SG_ i_L1_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_98
+ SG_ i_L2_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_98
+ SG_ i_L3_limit : 32|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_98
+
+BO_ 611 EVIS_BMPU_ID99_TPDO1: 8 EVIS_A
+ SG_ pfc_state_request : 0|8@1+ (1,0) [0|255] ""  BMPU_ID_99
+ SG_ pfc_mode_request : 8|8@1+ (1,0) [0|255] ""  BMPU_ID_99
+ SG_ grid_conf_request : 16|8@1+ (1,0) [0|255] ""  BMPU_ID_99
+ SG_ v2l_frequency_setpoint : 24|8@1+ (1,0) [0|255] ""  BMPU_ID_99
+ SG_ v2l_voltage_setpoint : 32|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_99
+ SG_ output_voltage_setpoint : 48|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_99
+
+BO_ 867 EVIS_BMPU_ID99_TPDO2: 8 EVIS_A
+ SG_ i_charge_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_99
+ SG_ i_discharge_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_99
+ SG_ active_power_setpoint : 32|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_99
+ SG_ reactive_power_setpoint : 48|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_99
+
+BO_ 1123 EVIS_BMPU_ID99_TPDO3: 6 EVIS_A
+ SG_ i_L1_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_99
+ SG_ i_L2_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_99
+ SG_ i_L3_limit : 32|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_99
+
+BO_ 612 EVIS_BMPU_ID100_TPDO1: 8 EVIS_A
+ SG_ pfc_state_request : 0|8@1+ (1,0) [0|255] ""  BMPU_ID_100
+ SG_ pfc_mode_request : 8|8@1+ (1,0) [0|255] ""  BMPU_ID_100
+ SG_ grid_conf_request : 16|8@1+ (1,0) [0|255] ""  BMPU_ID_100
+ SG_ v2l_frequency_setpoint : 24|8@1+ (1,0) [0|255] ""  BMPU_ID_100
+ SG_ v2l_voltage_setpoint : 32|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_100
+ SG_ output_voltage_setpoint : 48|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_100
+
+BO_ 868 EVIS_BMPU_ID100_TPDO2: 8 EVIS_A
+ SG_ i_charge_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_100
+ SG_ i_discharge_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_100
+ SG_ active_power_setpoint : 32|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_100
+ SG_ reactive_power_setpoint : 48|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_100
+
+BO_ 1124 EVIS_BMPU_ID100_TPDO3: 6 EVIS_A
+ SG_ i_L1_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_100
+ SG_ i_L2_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_100
+ SG_ i_L3_limit : 32|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_100
+
+BO_ 613 EVIS_BMPU_ID101_TPDO1: 8 EVIS_A
+ SG_ pfc_state_request : 0|8@1+ (1,0) [0|255] ""  BMPU_ID_101
+ SG_ pfc_mode_request : 8|8@1+ (1,0) [0|255] ""  BMPU_ID_101
+ SG_ grid_conf_request : 16|8@1+ (1,0) [0|255] ""  BMPU_ID_101
+ SG_ v2l_frequency_setpoint : 24|8@1+ (1,0) [0|255] ""  BMPU_ID_101
+ SG_ v2l_voltage_setpoint : 32|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_101
+ SG_ output_voltage_setpoint : 48|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_101
+
+BO_ 869 EVIS_BMPU_ID101_TPDO2: 8 EVIS_A
+ SG_ i_charge_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_101
+ SG_ i_discharge_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_101
+ SG_ active_power_setpoint : 32|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_101
+ SG_ reactive_power_setpoint : 48|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_101
+
+BO_ 1125 EVIS_BMPU_ID101_TPDO3: 6 EVIS_A
+ SG_ i_L1_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_101
+ SG_ i_L2_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_101
+ SG_ i_L3_limit : 32|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_101
+
+BO_ 614 EVIS_BMPU_ID102_TPDO1: 8 EVIS_A
+ SG_ pfc_state_request : 0|8@1+ (1,0) [0|255] ""  BMPU_ID_102
+ SG_ pfc_mode_request : 8|8@1+ (1,0) [0|255] ""  BMPU_ID_102
+ SG_ grid_conf_request : 16|8@1+ (1,0) [0|255] ""  BMPU_ID_102
+ SG_ v2l_frequency_setpoint : 24|8@1+ (1,0) [0|255] ""  BMPU_ID_102
+ SG_ v2l_voltage_setpoint : 32|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_102
+ SG_ output_voltage_setpoint : 48|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_102
+
+BO_ 870 EVIS_BMPU_ID102_TPDO2: 8 EVIS_A
+ SG_ i_charge_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_102
+ SG_ i_discharge_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_102
+ SG_ active_power_setpoint : 32|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_102
+ SG_ reactive_power_setpoint : 48|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_102
+
+BO_ 1126 EVIS_BMPU_ID102_TPDO3: 6 EVIS_A
+ SG_ i_L1_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_102
+ SG_ i_L2_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_102
+ SG_ i_L3_limit : 32|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_102
+
+BO_ 615 EVIS_BMPU_ID103_TPDO1: 8 EVIS_A
+ SG_ pfc_state_request : 0|8@1+ (1,0) [0|255] ""  BMPU_ID_103
+ SG_ pfc_mode_request : 8|8@1+ (1,0) [0|255] ""  BMPU_ID_103
+ SG_ grid_conf_request : 16|8@1+ (1,0) [0|255] ""  BMPU_ID_103
+ SG_ v2l_frequency_setpoint : 24|8@1+ (1,0) [0|255] ""  BMPU_ID_103
+ SG_ v2l_voltage_setpoint : 32|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_103
+ SG_ output_voltage_setpoint : 48|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_103
+
+BO_ 871 EVIS_BMPU_ID103_TPDO2: 8 EVIS_A
+ SG_ i_charge_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_103
+ SG_ i_discharge_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_103
+ SG_ active_power_setpoint : 32|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_103
+ SG_ reactive_power_setpoint : 48|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_103
+
+BO_ 1127 EVIS_BMPU_ID103_TPDO3: 6 EVIS_A
+ SG_ i_L1_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_103
+ SG_ i_L2_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_103
+ SG_ i_L3_limit : 32|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_103
+
+BO_ 616 EVIS_BMPU_ID104_TPDO1: 8 EVIS_A
+ SG_ pfc_state_request : 0|8@1+ (1,0) [0|255] ""  BMPU_ID_104
+ SG_ pfc_mode_request : 8|8@1+ (1,0) [0|255] ""  BMPU_ID_104
+ SG_ grid_conf_request : 16|8@1+ (1,0) [0|255] ""  BMPU_ID_104
+ SG_ v2l_frequency_setpoint : 24|8@1+ (1,0) [0|255] ""  BMPU_ID_104
+ SG_ v2l_voltage_setpoint : 32|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_104
+ SG_ output_voltage_setpoint : 48|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_104
+
+BO_ 872 EVIS_BMPU_ID104_TPDO2: 8 EVIS_A
+ SG_ i_charge_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_104
+ SG_ i_discharge_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_104
+ SG_ active_power_setpoint : 32|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_104
+ SG_ reactive_power_setpoint : 48|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_104
+
+BO_ 1128 EVIS_BMPU_ID104_TPDO3: 6 EVIS_A
+ SG_ i_L1_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_104
+ SG_ i_L2_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_104
+ SG_ i_L3_limit : 32|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_104
+
+BO_ 617 EVIS_BMPU_ID105_TPDO1: 8 EVIS_A
+ SG_ pfc_state_request : 0|8@1+ (1,0) [0|255] ""  BMPU_ID_105
+ SG_ pfc_mode_request : 8|8@1+ (1,0) [0|255] ""  BMPU_ID_105
+ SG_ grid_conf_request : 16|8@1+ (1,0) [0|255] ""  BMPU_ID_105
+ SG_ v2l_frequency_setpoint : 24|8@1+ (1,0) [0|255] ""  BMPU_ID_105
+ SG_ v2l_voltage_setpoint : 32|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_105
+ SG_ output_voltage_setpoint : 48|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_105
+
+BO_ 873 EVIS_BMPU_ID105_TPDO2: 8 EVIS_A
+ SG_ i_charge_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_105
+ SG_ i_discharge_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_105
+ SG_ active_power_setpoint : 32|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_105
+ SG_ reactive_power_setpoint : 48|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_105
+
+BO_ 1129 EVIS_BMPU_ID105_TPDO3: 6 EVIS_A
+ SG_ i_L1_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_105
+ SG_ i_L2_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_105
+ SG_ i_L3_limit : 32|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_105
+
+BO_ 618 EVIS_BMPU_ID106_TPDO1: 8 EVIS_A
+ SG_ pfc_state_request : 0|8@1+ (1,0) [0|255] ""  BMPU_ID_106
+ SG_ pfc_mode_request : 8|8@1+ (1,0) [0|255] ""  BMPU_ID_106
+ SG_ grid_conf_request : 16|8@1+ (1,0) [0|255] ""  BMPU_ID_106
+ SG_ v2l_frequency_setpoint : 24|8@1+ (1,0) [0|255] ""  BMPU_ID_106
+ SG_ v2l_voltage_setpoint : 32|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_106
+ SG_ output_voltage_setpoint : 48|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_106
+
+BO_ 874 EVIS_BMPU_ID106_TPDO2: 8 EVIS_A
+ SG_ i_charge_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_106
+ SG_ i_discharge_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_106
+ SG_ active_power_setpoint : 32|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_106
+ SG_ reactive_power_setpoint : 48|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_106
+
+BO_ 1130 EVIS_BMPU_ID106_TPDO3: 6 EVIS_A
+ SG_ i_L1_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_106
+ SG_ i_L2_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_106
+ SG_ i_L3_limit : 32|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_106
+
+BO_ 619 EVIS_BMPU_ID107_TPDO1: 8 EVIS_A
+ SG_ pfc_state_request : 0|8@1+ (1,0) [0|255] ""  BMPU_ID_107
+ SG_ pfc_mode_request : 8|8@1+ (1,0) [0|255] ""  BMPU_ID_107
+ SG_ grid_conf_request : 16|8@1+ (1,0) [0|255] ""  BMPU_ID_107
+ SG_ v2l_frequency_setpoint : 24|8@1+ (1,0) [0|255] ""  BMPU_ID_107
+ SG_ v2l_voltage_setpoint : 32|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_107
+ SG_ output_voltage_setpoint : 48|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_107
+
+BO_ 875 EVIS_BMPU_ID107_TPDO2: 8 EVIS_A
+ SG_ i_charge_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_107
+ SG_ i_discharge_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_107
+ SG_ active_power_setpoint : 32|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_107
+ SG_ reactive_power_setpoint : 48|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_107
+
+BO_ 1131 EVIS_BMPU_ID107_TPDO3: 6 EVIS_A
+ SG_ i_L1_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_107
+ SG_ i_L2_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_107
+ SG_ i_L3_limit : 32|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_107
+
+BO_ 620 EVIS_BMPU_ID108_TPDO1: 8 EVIS_A
+ SG_ pfc_state_request : 0|8@1+ (1,0) [0|255] ""  BMPU_ID_108
+ SG_ pfc_mode_request : 8|8@1+ (1,0) [0|255] ""  BMPU_ID_108
+ SG_ grid_conf_request : 16|8@1+ (1,0) [0|255] ""  BMPU_ID_108
+ SG_ v2l_frequency_setpoint : 24|8@1+ (1,0) [0|255] ""  BMPU_ID_108
+ SG_ v2l_voltage_setpoint : 32|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_108
+ SG_ output_voltage_setpoint : 48|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_108
+
+BO_ 876 EVIS_BMPU_ID108_TPDO2: 8 EVIS_A
+ SG_ i_charge_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_108
+ SG_ i_discharge_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_108
+ SG_ active_power_setpoint : 32|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_108
+ SG_ reactive_power_setpoint : 48|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_108
+
+BO_ 1132 EVIS_BMPU_ID108_TPDO3: 6 EVIS_A
+ SG_ i_L1_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_108
+ SG_ i_L2_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_108
+ SG_ i_L3_limit : 32|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_108
+
+BO_ 621 EVIS_BMPU_ID109_TPDO1: 8 EVIS_A
+ SG_ pfc_state_request : 0|8@1+ (1,0) [0|255] ""  BMPU_ID_109
+ SG_ pfc_mode_request : 8|8@1+ (1,0) [0|255] ""  BMPU_ID_109
+ SG_ grid_conf_request : 16|8@1+ (1,0) [0|255] ""  BMPU_ID_109
+ SG_ v2l_frequency_setpoint : 24|8@1+ (1,0) [0|255] ""  BMPU_ID_109
+ SG_ v2l_voltage_setpoint : 32|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_109
+ SG_ output_voltage_setpoint : 48|16@1+ (0.1,0) [0|6553.5] "V"  BMPU_ID_109
+
+BO_ 877 EVIS_BMPU_ID109_TPDO2: 8 EVIS_A
+ SG_ i_charge_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_109
+ SG_ i_discharge_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_109
+ SG_ active_power_setpoint : 32|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_109
+ SG_ reactive_power_setpoint : 48|16@1- (10,0) [-327680|327670] "W"  BMPU_ID_109
+
+BO_ 1133 EVIS_BMPU_ID109_TPDO3: 6 EVIS_A
+ SG_ i_L1_limit : 0|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_109
+ SG_ i_L2_limit : 16|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_109
+ SG_ i_L3_limit : 32|16@1+ (0.1,0) [0|6553.5] "A"  BMPU_ID_109
+
+BO_ 400 EVIS_SUP_CCS_TPDO1: 8 EVIS_A
+ SG_ CP_StatusCode : 0|8@1+ (1,0) [0|255] ""  SUP_CCS
+ SG_ CP_SubStatusCode : 8|8@1+ (1,0) [0|255] ""  SUP_CCS
+ SG_ CP_ErrorCode : 16|8@1+ (1,0) [0|255] ""  SUP_CCS
+ SG_ CP_error_from_state : 24|8@1+ (1,0) [0|255] ""  SUP_CCS
+ SG_ CP_error_from_sub_state : 32|8@1+ (1,0) [0|255] ""  SUP_CCS
+ SG_ ProtocolType : 40|8@1+ (1,0) [0|255] ""  SUP_CCS
+ SG_ ProtocolVersion : 48|16@1+ (1,0) [0|65535] ""  SUP_CCS
+
+BO_ 656 EVIS_SUP_CCS_TPDO2: 8 EVIS_A
+ SG_ EVSE_ChargeTransferredEnergy : 0|32@1+ (1,0) [0|4294967295] ""  SUP_CCS
+ SG_ StatusAndFaultsBits : 32|8@1+ (1,0) [0|255] ""  SUP_CCS
+ SG_ PilotStatusCode : 40|8@1+ (1,0) [0|255] ""  SUP_CCS
+ SG_ CP_ExtendedErrorCode : 48|16@1+ (1,0) [0|65535] ""  SUP_CCS
+
+BO_ 405 EVIS_SUP_CCS_TPDO3: 6 EVIS_A
+ SG_ EVSE_DischargeTransferredEnergy : 0|32@1+ (1,0) [0|4294967295] ""  SUP_CCS
+ SG_ CP_ChargeSettingWord : 32|16@1+ (1,0) [0|65535] ""  SUP_CCS
+
+BO_ 912 EVIS_SUP_CHA_TPDO1: 8 EVIS_A
+ SG_ CP_StatusCode : 0|8@1+ (1,0) [0|255] ""  SUP_CHA
+ SG_ CP_SubStatusCode : 8|8@1+ (1,0) [0|255] ""  SUP_CHA
+ SG_ CP_ErrorCode : 16|8@1+ (1,0) [0|255] ""  SUP_CHA
+ SG_ CP_error_from_state : 24|8@1+ (1,0) [0|255] ""  SUP_CHA
+ SG_ CP_error_from_sub_state : 32|8@1+ (1,0) [0|255] ""  SUP_CHA
+ SG_ ProtocolType : 40|8@1+ (1,0) [0|255] ""  SUP_CHA
+ SG_ ProtocolVersion : 48|16@1+ (1,0) [0|65535] ""  SUP_CHA
+
+BO_ 1168 EVIS_SUP_CHA_TPDO2: 8 EVIS_A
+ SG_ EVSE_ChargeTransferredEnergy : 0|32@1+ (1,0) [0|4294967295] ""  SUP_CHA
+ SG_ StatusAndFaultsBits : 32|8@1+ (1,0) [0|255] ""  SUP_CHA
+ SG_ PilotStatusCode : 40|8@1+ (1,0) [0|255] ""  SUP_CHA
+ SG_ CP_ExtendedErrorCode : 48|16@1+ (1,0) [0|65535] ""  SUP_CHA
+
+BO_ 661 EVIS_SUP_CHA_TPDO3: 6 EVIS_A
+ SG_ EVSE_DischargeTransferredEnergy : 0|32@1+ (1,0) [0|4294967295] ""  SUP_CHA
+ SG_ CP_ChargeSettingWord : 32|16@1+ (1,0) [0|65535] ""  SUP_CHA
+
+BO_TX_BU_ 592 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 593 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 594 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 595 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 596 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 597 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 598 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 599 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 600 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 601 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 602 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 603 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 604 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 605 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 606 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 862 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 1118 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 607 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 863 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 1119 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 608 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 864 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 1120 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 609 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 865 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 1121 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 610 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 866 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 1122 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 611 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 867 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 1123 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 612 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 868 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 1124 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 613 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 869 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 1125 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 614 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 870 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 1126 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 615 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 871 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 1127 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 616 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 872 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 1128 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 617 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 873 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 1129 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 618 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 874 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 1130 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 619 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 875 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 1131 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 620 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 876 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 1132 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 621 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 877 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 1133 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 400 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 656 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 405 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 912 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 1168 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+BO_TX_BU_ 661 : EVIS_A,EVIS_B,EVIS_C,EVIS_D;
+
+
+BA_DEF_ SG_  "SystemSignalLongSymbol" STRING ;
+BA_DEF_DEF_  "SystemSignalLongSymbol" "";
+BA_ "SystemSignalLongSymbol" SG_ 1169 EVSE_MaxOutLimitationsReachedBit "EVSE_MaxOutLimitationsReachedBits_CCS";
+BA_ "SystemSignalLongSymbol" SG_ 1185 EVSE_MaxOutLimitationsReach_0000 "EVSE_MaxOutLimitationsReachedBits_CCS";
+BA_ "SystemSignalLongSymbol" SG_ 1177 EVSE_MaxOutLimitationsReach_0001 "EVSE_MaxOutLimitationsReachedBits_CCS";
+BA_ "SystemSignalLongSymbol" SG_ 1193 EVSE_MaxOutLimitationsReach_0002 "EVSE_MaxOutLimitationsReachedBits_CCS";
+BA_ "SystemSignalLongSymbol" SG_ 1171 EVSE_MaxOutLimitationsReach_0003 "EVSE_MaxOutLimitationsReachedBits_CCS";
+BA_ "SystemSignalLongSymbol" SG_ 1187 EVSE_MaxOutLimitationsReach_0004 "EVSE_MaxOutLimitationsReachedBits_CCS";
+BA_ "SystemSignalLongSymbol" SG_ 1179 EVSE_MaxOutLimitationsReach_0005 "EVSE_MaxOutLimitationsReachedBits_CCS";
+BA_ "SystemSignalLongSymbol" SG_ 1195 EVSE_MaxOutLimitationsReach_0006 "EVSE_MaxOutLimitationsReachedBits_CCS";
+BA_ "SystemSignalLongSymbol" SG_ 528 PowerUnitsAllocationTarget_undeb "PowerUnitsAllocationTarget_undebounced_legacy";
+BA_ "SystemSignalLongSymbol" SG_ 528 PowerUnitsAllocationCurrent_unde "PowerUnitsAllocationCurrent_undebounced_legacy";
+BA_ "SystemSignalLongSymbol" SG_ 544 PowerUnitsAllocationTarget__0000 "PowerUnitsAllocationTarget_undebounced_legacy";
+BA_ "SystemSignalLongSymbol" SG_ 544 PowerUnitsAllocationCurrent_0000 "PowerUnitsAllocationCurrent_undebounced_legacy";
+BA_ "SystemSignalLongSymbol" SG_ 536 PowerUnitsAllocationTarget__0001 "PowerUnitsAllocationTarget_undebounced_legacy";
+BA_ "SystemSignalLongSymbol" SG_ 536 PowerUnitsAllocationCurrent_0001 "PowerUnitsAllocationCurrent_undebounced_legacy";
+BA_ "SystemSignalLongSymbol" SG_ 552 PowerUnitsAllocationTarget__0002 "PowerUnitsAllocationTarget_undebounced_legacy";
+BA_ "SystemSignalLongSymbol" SG_ 552 PowerUnitsAllocationCurrent_0002 "PowerUnitsAllocationCurrent_undebounced_legacy";
+BA_ "SystemSignalLongSymbol" SG_ 784 SUP_External_IMD_Insulation_Stat "SUP_External_IMD_Insulation_State";
+BA_ "SystemSignalLongSymbol" SG_ 800 SUP_External_IMD_Insulation_0000 "SUP_External_IMD_Insulation_State";
+BA_ "SystemSignalLongSymbol" SG_ 792 SUP_External_IMD_Insulation_0001 "SUP_External_IMD_Insulation_State";
+BA_ "SystemSignalLongSymbol" SG_ 808 SUP_External_IMD_Insulation_0002 "SUP_External_IMD_Insulation_State";
+BA_ "SystemSignalLongSymbol" SG_ 533 PowerUnitsAllocationTarget__0003 "PowerUnitsAllocationTarget_undebounced_extended";
+BA_ "SystemSignalLongSymbol" SG_ 533 PowerUnitsAllocationCurrent_0003 "PowerUnitsAllocationCurrent_undebounced_extended";
+BA_ "SystemSignalLongSymbol" SG_ 549 PowerUnitsAllocationTarget__0004 "PowerUnitsAllocationTarget_undebounced_extended";
+BA_ "SystemSignalLongSymbol" SG_ 549 PowerUnitsAllocationCurrent_0004 "PowerUnitsAllocationCurrent_undebounced_extended";
+BA_ "SystemSignalLongSymbol" SG_ 541 PowerUnitsAllocationTarget__0005 "PowerUnitsAllocationTarget_undebounced_extended";
+BA_ "SystemSignalLongSymbol" SG_ 541 PowerUnitsAllocationCurrent_0005 "PowerUnitsAllocationCurrent_undebounced_extended";
+BA_ "SystemSignalLongSymbol" SG_ 557 PowerUnitsAllocationTarget__0006 "PowerUnitsAllocationTarget_undebounced_extended";
+BA_ "SystemSignalLongSymbol" SG_ 557 PowerUnitsAllocationCurrent_0006 "PowerUnitsAllocationCurrent_undebounced_extended";
+BA_ "SystemSignalLongSymbol" SG_ 1040 PowerUnitsAllocationTarget__0007 "PowerUnitsAllocationTarget_undebounced_legacy";
+BA_ "SystemSignalLongSymbol" SG_ 1040 PowerUnitsAllocationCurrent_0007 "PowerUnitsAllocationCurrent_undebounced_legacy";
+BA_ "SystemSignalLongSymbol" SG_ 1056 PowerUnitsAllocationTarget__0008 "PowerUnitsAllocationTarget_undebounced_legacy";
+BA_ "SystemSignalLongSymbol" SG_ 1056 PowerUnitsAllocationCurrent_0008 "PowerUnitsAllocationCurrent_undebounced_legacy";
+BA_ "SystemSignalLongSymbol" SG_ 1048 PowerUnitsAllocationTarget__0009 "PowerUnitsAllocationTarget_undebounced_legacy";
+BA_ "SystemSignalLongSymbol" SG_ 1048 PowerUnitsAllocationCurrent_0009 "PowerUnitsAllocationCurrent_undebounced_legacy";
+BA_ "SystemSignalLongSymbol" SG_ 1064 PowerUnitsAllocationTarget__0010 "PowerUnitsAllocationTarget_undebounced_legacy";
+BA_ "SystemSignalLongSymbol" SG_ 1064 PowerUnitsAllocationCurrent_0010 "PowerUnitsAllocationCurrent_undebounced_legacy";
+BA_ "SystemSignalLongSymbol" SG_ 1296 SUP_External_IMD_Insulation_0003 "SUP_External_IMD_Insulation_State";
+BA_ "SystemSignalLongSymbol" SG_ 1312 SUP_External_IMD_Insulation_0004 "SUP_External_IMD_Insulation_State";
+BA_ "SystemSignalLongSymbol" SG_ 1304 SUP_External_IMD_Insulation_0005 "SUP_External_IMD_Insulation_State";
+BA_ "SystemSignalLongSymbol" SG_ 1320 SUP_External_IMD_Insulation_0006 "SUP_External_IMD_Insulation_State";
+BA_ "SystemSignalLongSymbol" SG_ 789 PowerUnitsAllocationTarget__0011 "PowerUnitsAllocationTarget_undebounced_extended";
+BA_ "SystemSignalLongSymbol" SG_ 789 PowerUnitsAllocationCurrent_0011 "PowerUnitsAllocationCurrent_undebounced_extended";
+BA_ "SystemSignalLongSymbol" SG_ 805 PowerUnitsAllocationTarget__0012 "PowerUnitsAllocationTarget_undebounced_extended";
+BA_ "SystemSignalLongSymbol" SG_ 805 PowerUnitsAllocationCurrent_0012 "PowerUnitsAllocationCurrent_undebounced_extended";
+BA_ "SystemSignalLongSymbol" SG_ 797 PowerUnitsAllocationTarget__0013 "PowerUnitsAllocationTarget_undebounced_extended";
+BA_ "SystemSignalLongSymbol" SG_ 797 PowerUnitsAllocationCurrent_0013 "PowerUnitsAllocationCurrent_undebounced_extended";
+BA_ "SystemSignalLongSymbol" SG_ 813 PowerUnitsAllocationTarget__0014 "PowerUnitsAllocationTarget_undebounced_extended";
+BA_ "SystemSignalLongSymbol" SG_ 813 PowerUnitsAllocationCurrent_0014 "PowerUnitsAllocationCurrent_undebounced_extended";
+
