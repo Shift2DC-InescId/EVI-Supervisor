@@ -65,8 +65,16 @@ class SupervisorController:
         self._lock = threading.RLock()
         self._session_active = False
         self._power_setpoint_w = 0
-        self._last_error: str | None = None
-        self._service_state = "ready" if secc is not None else "stopped"
+        self._last_error: str | None = (
+            "CAN disabled by configuration" if not config.can.enabled and secc is None else None
+        )
+        self._service_state = (
+            "ready"
+            if secc is not None
+            else "can_disabled"
+            if not config.can.enabled
+            else "stopped"
+        )
 
     @property
     def connected(self) -> bool:
@@ -76,6 +84,9 @@ class SupervisorController:
         with self._lock:
             if self._secc is not None:
                 return
+            if not self.config.can.enabled:
+                self.disable_can("CAN disabled by configuration")
+                return
             try:
                 self._connect_hardware()
                 self._service_state = "ready"
@@ -84,6 +95,15 @@ class SupervisorController:
                 self._service_state = "fault"
                 self._last_error = str(exc)
                 raise
+
+    def disable_can(self, reason: str = "CAN disabled") -> None:
+        with self._lock:
+            self._network = None
+            self._supervisor = None
+            self._secc = None
+            self._session_active = False
+            self._service_state = "can_disabled"
+            self._last_error = reason
 
     def _connect_hardware(self) -> None:
         import canopen

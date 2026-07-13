@@ -32,6 +32,9 @@ def create_app(config: AppConfig | None = None, controller: SupervisorController
     @app.on_event("startup")
     def startup() -> None:
         if controller is None:
+            if _skip_can(cfg):
+                ctrl.disable_can("CAN disabled for local UI/demo mode")
+                return
             try:
                 ctrl.connect()
             except Exception:
@@ -109,6 +112,12 @@ def _json_status(action) -> dict:
         raise
     except Exception as exc:
         raise HTTPException(status_code=500, detail=str(exc)) from exc
+
+
+def _skip_can(config: AppConfig) -> bool:
+    value = os.getenv("EVI_SUPERVISOR_SKIP_CAN", "")
+    env_skip = value.lower() in {"1", "true", "yes", "on"}
+    return env_skip or not config.can.enabled
 
 
 def _make_session(config: AppConfig) -> str:

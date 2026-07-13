@@ -12,6 +12,7 @@ except ModuleNotFoundError:  # pragma: no cover - Python < 3.11
 
 @dataclass(frozen=True)
 class CanConfig:
+    enabled: bool = True
     interface: str = "socketcan"
     channel: str = "can0"
     bitrate: int = 500_000
@@ -23,7 +24,7 @@ class CanConfig:
 class ChargepointConfig:
     type: str = "EVIS_A_CCS"
     interface: str = "EXTENDED"
-    power_unit_node_id: int = 80
+    power_unit_node_id: int = 96
     bmpu_list: tuple[int, ...] = (1,)
     allocation_mode: str = "parallel"
 

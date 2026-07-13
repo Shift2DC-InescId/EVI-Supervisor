@@ -1,4 +1,6 @@
 [can]
+# Set to false for local UI/demo runs on machines without SocketCAN.
+enabled = true
 # On the EVI Linux target this will normally be socketcan/can0.
 interface = "socketcan"
 channel = "can0"
@@ -9,8 +11,8 @@ heartbeat_ms = 1000
 [chargepoint]
 type = "EVIS_A_CCS"
 interface = "EXTENDED"
-# Physical power unit node seen on the CAN bus as MPU_ID_80 in the DBC.
-power_unit_node_id = 80
+# Physical power unit node seen on the CAN bus as BMPU_ID_96 in the DBC.
+power_unit_node_id = 96
 # AllocationWord uses EVI allocation indexes, not CAN node IDs; keep BMPU 1.
 bmpu_list = [1]
 allocation_mode = "parallel"
